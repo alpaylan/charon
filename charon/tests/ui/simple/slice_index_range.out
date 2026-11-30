@@ -53,9 +53,7 @@ where
     storage_live(_5)
     _5 = &(*self) with_metadata(read self.metadata)
     _3 = TraitClause2::index<'7>(move _4, move _5)
-    ↳⚡ storage_dead(index)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3) with_metadata(read _3.metadata)
     storage_dead(_5)
     storage_dead(_4)
@@ -113,27 +111,13 @@ fn core::slice::index::slice_index_fail::do_panic#3::runtime(end: usize, len: us
     storage_live(_10)
     _10 = &(*args_5._0)
     _9 = new_display<'65, '69, usize>[{built_in impl Sized for usize}, impl_Display_for_usize](move _10)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_10)
     storage_live(_11)
     storage_live(_12)
     _12 = &(*args_5._1)
     _11 = new_display<'74, '78, usize>[{built_in impl Sized for usize}, impl_Display_for_usize](move _12)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_12)
     args_8 = [move _9, move _11]
     storage_dead(_11)
@@ -149,27 +133,13 @@ fn core::slice::index::slice_index_fail::do_panic#3::runtime(end: usize, len: us
     _16 = &args_8
     _15 = &(*_16)
     _4 = core::fmt::{Arguments<'a>}::new<'86, 55usize, 2usize>(move _13, move _15)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_16)
     storage_dead(_15)
     storage_dead(_14)
     storage_dead(_13)
     _3 = panic_fmt<'91>(move _4)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 #[track_caller]
@@ -192,10 +162,7 @@ fn core::slice::index::slice_index_fail::do_panic#3(end: usize, len: usize) -> !
     storage_dead(_5)
     storage_dead(_4)
     _0 = core::slice::index::slice_index_fail::do_panic#3::runtime(move _3._0, move _3._1)
-    ↳⚡ storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 #[track_caller]
@@ -236,27 +203,13 @@ fn core::slice::index::slice_index_fail::do_panic#2::runtime(start: usize, end: 
     storage_live(_10)
     _10 = &(*args_5._0)
     _9 = new_display<'65, '69, usize>[{built_in impl Sized for usize}, impl_Display_for_usize](move _10)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(end)
-        storage_dead(start)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_10)
     storage_live(_11)
     storage_live(_12)
     _12 = &(*args_5._1)
     _11 = new_display<'74, '78, usize>[{built_in impl Sized for usize}, impl_Display_for_usize](move _12)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(end)
-        storage_dead(start)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_12)
     args_8 = [move _9, move _11]
     storage_dead(_11)
@@ -272,27 +225,13 @@ fn core::slice::index::slice_index_fail::do_panic#2::runtime(start: usize, end: 
     _16 = &args_8
     _15 = &(*_16)
     _4 = core::fmt::{Arguments<'a>}::new<'86, 40usize, 2usize>(move _13, move _15)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(end)
-        storage_dead(start)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_16)
     storage_dead(_15)
     storage_dead(_14)
     storage_dead(_13)
     _3 = panic_fmt<'91>(move _4)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(end)
-        storage_dead(start)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 #[track_caller]
@@ -315,10 +254,7 @@ fn core::slice::index::slice_index_fail::do_panic#2(start: usize, end: usize) ->
     storage_dead(_5)
     storage_dead(_4)
     _0 = core::slice::index::slice_index_fail::do_panic#2::runtime(move _3._0, move _3._1)
-    ↳⚡ storage_dead(_3)
-        storage_dead(end)
-        storage_dead(start)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 #[track_caller]
@@ -359,27 +295,13 @@ fn core::slice::index::slice_index_fail::do_panic#1::runtime(end: usize, len: us
     storage_live(_10)
     _10 = &(*args_5._0)
     _9 = new_display<'65, '69, usize>[{built_in impl Sized for usize}, impl_Display_for_usize](move _10)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_10)
     storage_live(_11)
     storage_live(_12)
     _12 = &(*args_5._1)
     _11 = new_display<'74, '78, usize>[{built_in impl Sized for usize}, impl_Display_for_usize](move _12)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_12)
     args_8 = [move _9, move _11]
     storage_dead(_11)
@@ -395,27 +317,13 @@ fn core::slice::index::slice_index_fail::do_panic#1::runtime(end: usize, len: us
     _16 = &args_8
     _15 = &(*_16)
     _4 = core::fmt::{Arguments<'a>}::new<'86, 55usize, 2usize>(move _13, move _15)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_16)
     storage_dead(_15)
     storage_dead(_14)
     storage_dead(_13)
     _3 = panic_fmt<'91>(move _4)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 #[track_caller]
@@ -438,10 +346,7 @@ fn core::slice::index::slice_index_fail::do_panic#1(end: usize, len: usize) -> !
     storage_dead(_5)
     storage_dead(_4)
     _0 = core::slice::index::slice_index_fail::do_panic#1::runtime(move _3._0, move _3._1)
-    ↳⚡ storage_dead(_3)
-        storage_dead(len)
-        storage_dead(end)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 #[track_caller]
@@ -482,27 +387,13 @@ fn core::slice::index::slice_index_fail::do_panic::runtime(start: usize, len: us
     storage_live(_10)
     _10 = &(*args_5._0)
     _9 = new_display<'65, '69, usize>[{built_in impl Sized for usize}, impl_Display_for_usize](move _10)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(start)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_10)
     storage_live(_11)
     storage_live(_12)
     _12 = &(*args_5._1)
     _11 = new_display<'74, '78, usize>[{built_in impl Sized for usize}, impl_Display_for_usize](move _12)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(start)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_12)
     args_8 = [move _9, move _11]
     storage_dead(_11)
@@ -518,27 +409,13 @@ fn core::slice::index::slice_index_fail::do_panic::runtime(start: usize, len: us
     _16 = &args_8
     _15 = &(*_16)
     _4 = core::fmt::{Arguments<'a>}::new<'86, 57usize, 2usize>(move _13, move _15)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(start)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_16)
     storage_dead(_15)
     storage_dead(_14)
     storage_dead(_13)
     _3 = panic_fmt<'91>(move _4)
-    ↳⚡ storage_dead(args_8)
-        storage_dead(args_5)
-        storage_dead(_4)
-        storage_dead(_3)
-        storage_dead(len)
-        storage_dead(start)
-        storage_dead(_17)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 #[track_caller]
@@ -561,10 +438,7 @@ fn core::slice::index::slice_index_fail::do_panic(start: usize, len: usize) -> !
     storage_dead(_5)
     storage_dead(_4)
     _0 = core::slice::index::slice_index_fail::do_panic::runtime(move _3._0, move _3._1)
-    ↳⚡ storage_dead(_3)
-        storage_dead(len)
-        storage_dead(start)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: core::slice::index::slice_index_fail
@@ -635,21 +509,7 @@ fn slice_index_fail(start: usize, end: usize, len: usize) -> !
                 storage_live(_23)
                 _23 = copy len
                 _0 = core::slice::index::slice_index_fail::do_panic#3(move _22, move _23)
-                ↳⚡ storage_dead(_23)
-                    storage_dead(_22)
-                    storage_dead(_21)
-                    storage_dead(_20)
-                    storage_dead(_19)
-                    storage_dead(_15)
-                    storage_dead(_14)
-                    storage_dead(_13)
-                    storage_dead(_9)
-                    storage_dead(_8)
-                    storage_dead(_7)
-                    storage_dead(len)
-                    storage_dead(end)
-                    storage_dead(start)
-                    unwind_continue
+                ↳⚡ unwind_continue
             }
             storage_dead(_18)
             storage_dead(_17)
@@ -659,21 +519,7 @@ fn slice_index_fail(start: usize, end: usize, len: usize) -> !
             storage_live(_21)
             _21 = copy end
             _19 = core::slice::index::slice_index_fail::do_panic#2(move _20, move _21)
-            ↳⚡ storage_dead(_23)
-                storage_dead(_22)
-                storage_dead(_21)
-                storage_dead(_20)
-                storage_dead(_19)
-                storage_dead(_15)
-                storage_dead(_14)
-                storage_dead(_13)
-                storage_dead(_9)
-                storage_dead(_8)
-                storage_dead(_7)
-                storage_dead(len)
-                storage_dead(end)
-                storage_dead(start)
-                unwind_continue
+            ↳⚡ unwind_continue
         }
         storage_dead(_12)
         storage_dead(_11)
@@ -683,21 +529,7 @@ fn slice_index_fail(start: usize, end: usize, len: usize) -> !
         storage_live(_15)
         _15 = copy len
         _13 = core::slice::index::slice_index_fail::do_panic#1(move _14, move _15)
-        ↳⚡ storage_dead(_23)
-            storage_dead(_22)
-            storage_dead(_21)
-            storage_dead(_20)
-            storage_dead(_19)
-            storage_dead(_15)
-            storage_dead(_14)
-            storage_dead(_13)
-            storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(_7)
-            storage_dead(len)
-            storage_dead(end)
-            storage_dead(start)
-            unwind_continue
+        ↳⚡ unwind_continue
     }
     storage_dead(_6)
     storage_dead(_5)
@@ -707,21 +539,7 @@ fn slice_index_fail(start: usize, end: usize, len: usize) -> !
     storage_live(_9)
     _9 = copy len
     _7 = core::slice::index::slice_index_fail::do_panic(move _8, move _9)
-    ↳⚡ storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        storage_dead(_9)
-        storage_dead(_8)
-        storage_dead(_7)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(start)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: core::slice::index::get_offset_len_noubcheck
@@ -846,8 +664,7 @@ where
     storage_live(_2)
     _2 = &raw const (*self) with_metadata(read self.metadata)
     _0 = metadata<[T]>(move _2)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(self)
     return
@@ -884,9 +701,7 @@ where
     storage_live(_5)
     _5 = copy self.0
     _3 = checked_sub(move _4, move _5)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     match _3 {
@@ -900,9 +715,7 @@ where
             storage_live(_10)
             _10 = &(*slice) with_metadata(read slice.metadata)
             _9 = core::slice::{[T]}::len<'19, T>[TraitClause0](move _10)
-            ↳⚡ storage_dead(slice)
-                storage_dead(self)
-                unwind_continue
+            ↳⚡ unwind_continue
             storage_dead(_10)
             _7 = move _8 <= move _9
             if move _7 {
@@ -918,9 +731,7 @@ where
                 storage_live(_16)
                 _16 = copy new_len
                 _13 = get_offset_len_noubcheck<T>[TraitClause0](move _14, move _15, move _16)
-                ↳⚡ storage_dead(slice)
-                    storage_dead(self)
-                    unwind_continue
+                ↳⚡ unwind_continue
                 storage_dead(_16)
                 storage_dead(_15)
                 storage_dead(_14)
@@ -985,9 +796,7 @@ where
     storage_live(_5)
     _5 = copy self.0
     _3 = checked_sub(move _4, move _5)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     match _3 {
@@ -1001,9 +810,7 @@ where
             storage_live(_10)
             _10 = &(*slice) with_metadata(read slice.metadata)
             _9 = core::slice::{[T]}::len<'20, T>[TraitClause0](move _10)
-            ↳⚡ storage_dead(slice)
-                storage_dead(self)
-                unwind_continue
+            ↳⚡ unwind_continue
             storage_dead(_10)
             _7 = move _8 <= move _9
             if move _7 {
@@ -1019,9 +826,7 @@ where
                 storage_live(_16)
                 _16 = copy new_len
                 _13 = get_offset_len_mut_noubcheck<T>[TraitClause0](move _14, move _15, move _16)
-                ↳⚡ storage_dead(slice)
-                    storage_dead(self)
-                    unwind_continue
+                ↳⚡ unwind_continue
                 storage_dead(_16)
                 storage_dead(_15)
                 storage_dead(_14)
@@ -1124,13 +929,7 @@ fn impl_SliceIndex_slice_for_Range_usize::get_unchecked::precondition_check(star
     storage_live(_13)
     _13 = &(*msg) with_metadata(read msg.metadata)
     _12 = from_str<'7>(move _13)
-    ↳⚡ storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(msg)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(start)
-        unwind_terminate(abi)
+    ↳⚡ unwind_terminate(abi)
     storage_dead(_13)
     _11 = panic_nounwind_fmt<'12>(move _12, const false)
     ↳⚡ undefined_behavior
@@ -1174,10 +973,7 @@ where
         storage_live(_8)
         _8 = copy slice
         _7 = core::ptr::const_ptr::{*const [T]}::len<T>[TraitClause0](move _8)
-        ↳⚡ storage_dead(_15)
-            storage_dead(slice)
-            storage_dead(self)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_8)
         _4 = impl_SliceIndex_slice_for_Range_usize::get_unchecked::precondition_check(move _5, move _6, move _7)
         ↳⚡ undefined_behavior
@@ -1203,10 +999,7 @@ where
     storage_live(_14)
     _14 = copy new_len
     _0 = get_offset_len_noubcheck<T>[TraitClause0](move _12, move _13, move _14)
-    ↳⚡ storage_dead(_15)
-        storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_14)
     storage_dead(_13)
     storage_dead(_12)
@@ -1283,13 +1076,7 @@ fn impl_SliceIndex_slice_for_Range_usize::get_unchecked_mut::precondition_check(
     storage_live(_13)
     _13 = &(*msg) with_metadata(read msg.metadata)
     _12 = from_str<'7>(move _13)
-    ↳⚡ storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(msg)
-        storage_dead(len)
-        storage_dead(end)
-        storage_dead(start)
-        unwind_terminate(abi)
+    ↳⚡ unwind_terminate(abi)
     storage_dead(_13)
     _11 = panic_nounwind_fmt<'12>(move _12, const false)
     ↳⚡ undefined_behavior
@@ -1333,10 +1120,7 @@ where
         storage_live(_8)
         _8 = copy slice
         _7 = core::ptr::mut_ptr::{*mut [T]}::len<T>[TraitClause0](move _8)
-        ↳⚡ storage_dead(_15)
-            storage_dead(slice)
-            storage_dead(self)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_8)
         _4 = impl_SliceIndex_slice_for_Range_usize::get_unchecked_mut::precondition_check(move _5, move _6, move _7)
         ↳⚡ undefined_behavior
@@ -1362,10 +1146,7 @@ where
     storage_live(_14)
     _14 = copy new_len
     _0 = get_offset_len_mut_noubcheck<T>[TraitClause0](move _12, move _13, move _14)
-    ↳⚡ storage_dead(_15)
-        storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_14)
     storage_dead(_13)
     storage_dead(_12)
@@ -1425,14 +1206,7 @@ where
     storage_live(_7)
     _7 = &(*slice) with_metadata(read slice.metadata)
     len = core::slice::{[T]}::len<'10, T>[TraitClause0](move _7)
-    ↳⚡ storage_dead(_27)
-        storage_dead(_26)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_12)
-        storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_7)
     storage_live(_8)
     storage_live(_9)
@@ -1465,14 +1239,7 @@ where
         storage_live(_17)
         _17 = copy start
         _15 = checked_sub(move _16, move _17)
-        ↳⚡ storage_dead(_27)
-            storage_dead(_26)
-            storage_dead(_25)
-            storage_dead(_24)
-            storage_dead(_12)
-            storage_dead(slice)
-            storage_dead(self)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_17)
         storage_dead(_16)
         match _15 {
@@ -1488,14 +1255,7 @@ where
                 storage_live(_23)
                 _23 = copy new_len
                 _20 = get_offset_len_mut_noubcheck<T>[TraitClause0](move _21, move _22, move _23)
-                ↳⚡ storage_dead(_27)
-                    storage_dead(_26)
-                    storage_dead(_25)
-                    storage_dead(_24)
-                    storage_dead(_12)
-                    storage_dead(slice)
-                    storage_dead(self)
-                    unwind_continue
+                ↳⚡ unwind_continue
                 storage_dead(_23)
                 storage_dead(_22)
                 storage_dead(_21)
@@ -1537,24 +1297,10 @@ where
     storage_live(_28)
     _28 = &(*slice) with_metadata(read slice.metadata)
     _27 = core::slice::{[T]}::len<'13, T>[TraitClause0](move _28)
-    ↳⚡ storage_dead(_27)
-        storage_dead(_26)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_12)
-        storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_28)
     _24 = slice_index_fail(move _25, move _26, move _27)
-    ↳⚡ storage_dead(_27)
-        storage_dead(_26)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_12)
-        storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: core::slice::index::{impl SliceIndex<[T]> for RangeInclusive<usize>[{built_in impl Sized for usize}]}::index
@@ -1605,14 +1351,7 @@ where
     storage_live(_7)
     _7 = &(*slice) with_metadata(read slice.metadata)
     len = core::slice::{[T]}::len<'9, T>[TraitClause0](move _7)
-    ↳⚡ storage_dead(_27)
-        storage_dead(_26)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_12)
-        storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_7)
     storage_live(_8)
     storage_live(_9)
@@ -1645,14 +1384,7 @@ where
         storage_live(_17)
         _17 = copy start
         _15 = checked_sub(move _16, move _17)
-        ↳⚡ storage_dead(_27)
-            storage_dead(_26)
-            storage_dead(_25)
-            storage_dead(_24)
-            storage_dead(_12)
-            storage_dead(slice)
-            storage_dead(self)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_17)
         storage_dead(_16)
         match _15 {
@@ -1668,14 +1400,7 @@ where
                 storage_live(_23)
                 _23 = copy new_len
                 _20 = get_offset_len_noubcheck<T>[TraitClause0](move _21, move _22, move _23)
-                ↳⚡ storage_dead(_27)
-                    storage_dead(_26)
-                    storage_dead(_25)
-                    storage_dead(_24)
-                    storage_dead(_12)
-                    storage_dead(slice)
-                    storage_dead(self)
-                    unwind_continue
+                ↳⚡ unwind_continue
                 storage_dead(_23)
                 storage_dead(_22)
                 storage_dead(_21)
@@ -1717,24 +1442,10 @@ where
     storage_live(_28)
     _28 = &(*slice) with_metadata(read slice.metadata)
     _27 = core::slice::{[T]}::len<'12, T>[TraitClause0](move _28)
-    ↳⚡ storage_dead(_27)
-        storage_dead(_26)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_12)
-        storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_28)
     _24 = slice_index_fail(move _25, move _26, move _27)
-    ↳⚡ storage_dead(_27)
-        storage_dead(_26)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_12)
-        storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: core::slice::index::{impl SliceIndex<[T]> for RangeInclusive<usize>[{built_in impl Sized for usize}]}::get_unchecked_mut
@@ -1754,16 +1465,12 @@ where
     storage_live(_4)
     _4 = move self
     _3 = into_slice_range(move _4)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_live(_5)
     _5 = copy slice
     _0 = impl_SliceIndex_slice_for_Range_usize::get_unchecked_mut<T>[TraitClause0](move _3, move _5)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_3)
     storage_dead(slice)
@@ -1788,16 +1495,12 @@ where
     storage_live(_4)
     _4 = move self
     _3 = into_slice_range(move _4)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_live(_5)
     _5 = copy slice
     _0 = impl_SliceIndex_slice_for_Range_usize::get_unchecked<T>[TraitClause0](move _3, move _5)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_3)
     storage_dead(slice)
@@ -1832,18 +1535,14 @@ where
     storage_live(_6)
     _6 = &self
     _5 = end<'23, usize>[{built_in impl Sized for usize}](move _6)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     _4 = copy (*_5)
     storage_live(_7)
     storage_live(_8)
     _8 = &(*slice) with_metadata(read slice.metadata)
     _7 = core::slice::{[T]}::len<'27, T>[TraitClause0](move _8)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_8)
     _3 = move _4 >= move _7
     if move _3 {
@@ -1855,16 +1554,12 @@ where
         storage_live(_10)
         _10 = move self
         _9 = into_slice_range(move _10)
-        ↳⚡ storage_dead(slice)
-            storage_dead(self)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_10)
         storage_live(_11)
         _11 = &two-phase-mut (*slice) with_metadata(read slice.metadata)
         _0 = impl_SliceIndex_slice_for_Range_usize::get_mut<'38, T>[TraitClause0](move _9, move _11)
-        ↳⚡ storage_dead(slice)
-            storage_dead(self)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_11)
         storage_dead(_9)
         storage_dead(_3)
@@ -1908,18 +1603,14 @@ where
     storage_live(_6)
     _6 = &self
     _5 = end<'22, usize>[{built_in impl Sized for usize}](move _6)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     _4 = copy (*_5)
     storage_live(_7)
     storage_live(_8)
     _8 = &(*slice) with_metadata(read slice.metadata)
     _7 = core::slice::{[T]}::len<'26, T>[TraitClause0](move _8)
-    ↳⚡ storage_dead(slice)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_8)
     _3 = move _4 >= move _7
     if move _3 {
@@ -1931,16 +1622,12 @@ where
         storage_live(_10)
         _10 = move self
         _9 = into_slice_range(move _10)
-        ↳⚡ storage_dead(slice)
-            storage_dead(self)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_10)
         storage_live(_11)
         _11 = &(*slice) with_metadata(read slice.metadata)
         _0 = impl_SliceIndex_slice_for_Range_usize::get<'37, T>[TraitClause0](move _9, move _11)
-        ↳⚡ storage_dead(slice)
-            storage_dead(self)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_11)
         storage_dead(_9)
         storage_dead(_3)
@@ -1993,11 +1680,9 @@ pub fn slice_index_range<'_0>(slice: &'_0 [u8]) -> &'_0 [u8]
     _4 = &(*slice) with_metadata(read slice.metadata)
     storage_live(_5)
     _5 = core::ops::range::{RangeInclusive<Idx>[TraitClause0]}::new<usize>[{built_in impl Sized for usize}](const 0usize, const 10usize)
-    ↳⚡ storage_dead(slice)
-        unwind_continue
+    ↳⚡ unwind_continue
     _3 = impl_Index_for_slice::index<'9, u8, RangeInclusive<usize>[{built_in impl Sized for usize}]>[{built_in impl Sized for u8}, {built_in impl Sized for RangeInclusive<usize>[{built_in impl Sized for usize}]}, impl_SliceIndex_slice_for_RangeInclusive_usize<u8>[{built_in impl Sized for u8}]](move _4, move _5)
-    ↳⚡ storage_dead(slice)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _2 = &(*_3) with_metadata(read _3.metadata)

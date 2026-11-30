@@ -304,10 +304,7 @@ extern "rust-call" fn call_mut<'_0>(state: &'_0 mut {closure}, args: (u8,))
     storage_live(_3)
     _3 = &(*state)
     _0 = call<'2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -326,10 +323,7 @@ extern "rust-call" fn call_once(_1: {closure}, _2: (u8,))
     storage_live(_3)
     _3 = &mut _1
     _0 = call_mut<'3>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -350,10 +344,7 @@ fn {as_fn}(arg1: u8)
     args = (move arg1,)
     state = {closure} {  }
     _0 = call_once(move state, move args)
-    ↳⚡ storage_dead(state)
-        storage_dead(args)
-        storage_dead(arg1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(state)
     storage_dead(args)
     storage_dead(arg1)
@@ -514,22 +505,10 @@ where
     storage_live(_14)
     storage_live(size)
     size = size_of<T>[TraitClause0]()
-    ↳⚡ storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_12)
-        storage_dead(_9)
-        storage_dead(_17)
-        storage_dead(_16)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(align)
     align = align_of<T>[TraitClause0]()
-    ↳⚡ storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_12)
-        storage_dead(_9)
-        storage_dead(_17)
-        storage_dead(_16)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(_16)
     storage_live(_17)
     // This is `const (false)` in the MIR we get, but `true` in const evaluation.

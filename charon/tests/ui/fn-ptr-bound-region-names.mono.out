@@ -15,9 +15,7 @@ extern "rust-call" fn call_once::<u8, u8><'_0>(_1: fn<'_0_1>(&'_0_1 u8) -> &'_0_
 
     storage_live(_0)
     _0 = (move _1)<'2>(move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -55,9 +53,7 @@ fn call::<fn<'_0_1>(&'_0_1 u8) -> &'_0_1 u8><'_0>(f: fn<'_0_1>(&'_0_1 u8) -> &'_
     _6 = &(*x)
     _5 = (move _6,)
     _3 = call_once::<u8, u8><'6>(move _4, move _5)
-    ↳⚡ storage_dead(x)
-        storage_dead(f)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3)
     storage_dead(_6)
     storage_dead(_5)
@@ -88,9 +84,7 @@ fn call::<fn<'a>(&'a u8) -> &'a u8><'_0>(f: fn<'a>(&'a u8) -> &'a u8, x: &'_0 u8
     _6 = &(*x)
     _5 = (move _6,)
     _3 = call_once::<u8, u8><'6>(move _4, move _5)
-    ↳⚡ storage_dead(x)
-        storage_dead(f)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3)
     storage_dead(_6)
     storage_dead(_5)
@@ -149,15 +143,7 @@ fn main()
     _5 = &(*_12)
     _4 = &(*_5)
     _2 = call::<fn<'a>(&'a u8) -> &'a u8><'16>(move _3, move _4)
-    ↳⚡ storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(_14)
     storage_live(_17)
     storage_live(_18)
@@ -180,15 +166,7 @@ fn main()
     _10 = &(*_11)
     _9 = &(*_10)
     _7 = call::<fn<'_0_1>(&'_0_1 u8) -> &'_0_1 u8><'23>(move _8, move _9)
-    ↳⚡ storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_9)
     storage_dead(_8)
     storage_dead(_10)

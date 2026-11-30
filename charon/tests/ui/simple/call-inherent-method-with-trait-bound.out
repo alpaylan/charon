@@ -63,8 +63,7 @@ where
 
     storage_live(_0)
     drop[{built_in impl Destruct for S}::drop_glue<'2>] (*_1)._0
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = ()
     storage_dead(_1)
     return
@@ -84,16 +83,10 @@ where
     _0 = ()
     conditional_drop[{built_in impl Destruct for Q}::drop_glue<'0>] _k
     ↳⚡ conditional_drop[drop_glue<'2, S>[TraitClause0]] _x
-        ↳⚡ storage_dead(_k)
-            storage_dead(_x)
-            unwind_terminate(in_cleanup)
-        storage_dead(_k)
-        storage_dead(_x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     conditional_drop[drop_glue<'1, S>[TraitClause0]] _x
-    ↳⚡ storage_dead(_k)
-        storage_dead(_x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_k)
     storage_dead(_x)
     return
@@ -114,16 +107,10 @@ where
     _0 = ()
     conditional_drop[{built_in impl Destruct for Q}::drop_glue<'0>] _k
     ↳⚡ conditional_drop[drop_glue<'2, S>[TraitClause0]] _x
-        ↳⚡ storage_dead(_k)
-            storage_dead(_x)
-            unwind_terminate(in_cleanup)
-        storage_dead(_k)
-        storage_dead(_x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     conditional_drop[drop_glue<'1, S>[TraitClause0]] _x
-    ↳⚡ storage_dead(_k)
-        storage_dead(_x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_k)
     storage_dead(_x)
     return
@@ -145,8 +132,7 @@ pub fn test1(map: HashMap<()>[{built_in impl Sized for ()}])
     storage_live(_4)
     _4 = ()
     _2 = top_level_get<(), (), ()>[{built_in impl Sized for ()}, {built_in impl Sized for ()}, impl_Trait_for_unit](move _3, move _4)
-    ↳⚡ storage_dead(map)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(_2)
@@ -171,8 +157,7 @@ pub fn test2(map: HashMap<()>[{built_in impl Sized for ()}])
     storage_live(_4)
     _4 = ()
     _2 = test_crate::{HashMap<S>[TraitClause0]}::get<(), (), ()>[{built_in impl Sized for ()}, {built_in impl Sized for ()}, impl_Trait_for_unit](move _3, move _4)
-    ↳⚡ storage_dead(map)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(_2)

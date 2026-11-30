@@ -67,8 +67,7 @@ fn method(self: Box::<S, Global>)
     storage_live(_0)
     _0 = ()
     conditional_drop[{impl Destruct for Box::<S, Global>}::drop_glue::<S, Global><'0>] self
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(self)
     return
 }
@@ -84,9 +83,7 @@ fn {vtable_method}(_1: Box::<(dyn Trait), Global>)
     storage_live(_2)
     _2 = concretize<Box::<S, Global>>(move _1)
     _0 = method(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -137,14 +134,10 @@ fn main()
     storage_live(_3)
     _3 = S {  }
     _2 = new::<S>(move _3)
-    ↳⚡ storage_dead(_7)
-        storage_dead(_6)
-        unwind_continue
+    ↳⚡ unwind_continue
     b = unsize_cast<Box::<(dyn Trait), Global>, &impl_Trait_for_S::{vtable}>(move _2)
     conditional_drop[{impl Destruct for Box::<S, Global>}::drop_glue::<S, Global><'2>] _2
-    ↳⚡ storage_dead(_7)
-        storage_dead(_6)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     fake_read(b)
@@ -157,23 +150,15 @@ fn main()
     _7 = cast<fn(Box::<(dyn Trait), Global>)>(move _6)
     _4 = (read _7)(move _5)
     ↳⚡ conditional_drop[{impl Destruct for Box::<(dyn Trait), Global>}::drop_glue::<(dyn Trait), Global><'8>] _5
-        ↳⚡ storage_dead(_7)
-            storage_dead(_6)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[{impl Destruct for Box::<(dyn Trait), Global>}::drop_glue::<(dyn Trait), Global><'10>] b
-        ↳⚡ storage_dead(_7)
-            storage_dead(_6)
-            unwind_terminate(in_cleanup)
-        storage_dead(_7)
-        storage_dead(_6)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ()
     conditional_drop[{impl Destruct for Box::<(dyn Trait), Global>}::drop_glue::<(dyn Trait), Global><'9>] b
-    ↳⚡ storage_dead(_7)
-        storage_dead(_6)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(b)
     storage_dead(_7)
     storage_dead(_6)

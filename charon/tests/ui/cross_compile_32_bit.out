@@ -66,8 +66,7 @@ fn main()
     storage_live(_9)
     _9 = &raw mut x
     _8 = new_unchecked<usize>(move _9)
-    ↳⚡ storage_dead(_6)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_9)
     a = HasPointerNiche::Second { _0: move _8 }
     storage_dead(_8)

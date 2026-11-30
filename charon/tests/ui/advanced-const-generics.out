@@ -186,9 +186,7 @@ where
         },
     }
     _0 = core::fmt::{Formatter<'a>}::write_str<'2, '30, '31>(move _3, move _4)
-    ↳⚡ storage_dead(f)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(f)

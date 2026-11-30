@@ -46,7 +46,7 @@ and statement_kind =
           no-op. Not all local deallocations are explicit: if a non-return local
           is still live at function end (return or unwind), it is implicitly
           deallocated. If [--deallocate-all-locals] is set, all local
-          deallocations are made explicit. *)
+          deallocations on return are made explicit. *)
   | PlaceMention of place
       (** A place is mentioned, but not accessed. The place itself must still be
           valid though, so this statement is not a no-op: it can trigger UB if

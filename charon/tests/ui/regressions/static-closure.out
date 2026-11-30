@@ -224,22 +224,7 @@ extern "rust-call" fn impl_Fn_for_closure::call<'_0>(_1: &'_0 test_crate::BAR::{
     storage_live(_19)
     _19 = Option::<Arguments::<'_>>::None {  }
     _13 = assert_failed::<i32, i32><'28, '29, '30>(move _14, move _15, move _17, move _19)
-    ↳⚡ storage_dead(_20)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        storage_dead(kind)
-        storage_dead(a)
-        storage_dead(tupled_args)
-        storage_dead(_1)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: test_crate::BAR::{impl FnMut<(i32,)> for test_crate::BAR::{closure}}::call_mut
@@ -254,10 +239,7 @@ extern "rust-call" fn call_mut<'_0>(state: &'_0 mut test_crate::BAR::{closure}, 
     storage_live(_3)
     _3 = &(*state)
     _0 = impl_Fn_for_closure::call<'2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -276,10 +258,7 @@ extern "rust-call" fn call_once(_1: test_crate::BAR::{closure}, _2: (i32,))
     storage_live(_3)
     _3 = &mut _1
     _0 = call_mut<'5>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -300,10 +279,7 @@ fn {as_fn}(arg1: i32)
     args = (move arg1,)
     state = test_crate::BAR::{closure} {  }
     _0 = call_once(move state, move args)
-    ↳⚡ storage_dead(state)
-        storage_dead(args)
-        storage_dead(arg1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(state)
     storage_dead(args)
     storage_dead(arg1)
@@ -431,22 +407,7 @@ extern "rust-call" fn {impl Fn<(i32,)> for test_crate::foo::{closure}::<u8>}::ca
     storage_live(_19)
     _19 = Option::<Arguments::<'_>>::None {  }
     _13 = assert_failed::<i32, i32><'28, '29, '30>(move _14, move _15, move _17, move _19)
-    ↳⚡ storage_dead(_20)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        storage_dead(kind)
-        storage_dead(a)
-        storage_dead(tupled_args)
-        storage_dead(_1)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: test_crate::foo::<u8>

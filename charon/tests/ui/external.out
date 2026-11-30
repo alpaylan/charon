@@ -222,9 +222,7 @@ where
     storage_live(_4)
     _4 = &two-phase-mut (*y)
     _0 = core::mem::swap<'11, '12, T>[TraitClause0](move _3, move _4)
-    ↳⚡ storage_dead(y)
-        storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(y)
@@ -245,12 +243,10 @@ pub fn test_new_non_zero_u32(x: u32) -> NonZero<u32>[{built_in impl Sized for u3
     storage_live(_3)
     _3 = copy x
     _2 = core::num::nonzero::{NonZero<T>[TraitClause0, TraitClause1]}::new<u32>[{built_in impl Sized for u32}, impl_ZeroablePrimitive_for_u32](move _3)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     _0 = unwrap<NonZero<u32>[{built_in impl Sized for u32}, impl_ZeroablePrimitive_for_u32]>[{built_in impl Sized for NonZero<u32>[{built_in impl Sized for u32}, impl_ZeroablePrimitive_for_u32]}](move _2)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(x)
     return
@@ -298,8 +294,7 @@ pub fn use_get<'_0>(rc: &'_0 Cell<u32>[{built_in impl MetaSized for u32}]) -> u3
     storage_live(_2)
     _2 = &(*rc)
     _0 = core::cell::{Cell<T>[TraitClause0::ImpliedClause0]}::get<'6, u32>[{built_in impl Sized for u32}, impl_Copy_for_u32](move _2)
-    ↳⚡ storage_dead(rc)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(rc)
     return
@@ -320,9 +315,7 @@ pub fn incr<'_0>(rc: &'_0 mut Cell<u32>[{built_in impl MetaSized for u32}])
     storage_live(_3)
     _3 = &two-phase-mut (*rc)
     _2 = core::cell::{Cell<T>[TraitClause0]}::get_mut<'8, u32>[{built_in impl MetaSized for u32}](move _3)
-    ↳⚡ storage_dead(_4)
-        storage_dead(rc)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     _4 = copy (*_2) panic.+ const 1u32
     (*_2) = move _4

@@ -109,10 +109,7 @@ where
     storage_live(_4)
     _4 = copy i
     _0 = TraitClause1::of_usize(move _4)
-    ↳⚡ storage_dead(i)
-        storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(i)
     storage_dead(tupled_args)
@@ -135,10 +132,7 @@ where
     storage_live(_3)
     _3 = &mut _1
     _0 = call_mut<'3, T, K>[TraitClause0, TraitClause1](move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)

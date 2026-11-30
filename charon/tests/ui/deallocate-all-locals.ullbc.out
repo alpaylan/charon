@@ -155,10 +155,6 @@ fn sum(x: u32, y: u32) -> u32
     }
 
     bb6 (cleanup): {
-        storage_dead(_8);
-        storage_dead(_6);
-        storage_dead(y);
-        storage_dead(x);
         unwind_continue;
     }
 
@@ -209,9 +205,6 @@ unsafe fn drop_glue<'_0>(_1: &'_0 mut Guard)
     }
 
     bb2 (cleanup): {
-        storage_dead(_3);
-        storage_dead(_2);
-        storage_dead(_1);
         unwind_continue;
     }
 }
@@ -257,12 +250,10 @@ fn with_guard(x: u32) -> u32
     }
 
     bb4 (cleanup): {
-        storage_dead(x);
         unwind_continue;
     }
 
     bb5 (terminate): {
-        storage_dead(x);
         unwind_terminate(in_cleanup);
     }
 }

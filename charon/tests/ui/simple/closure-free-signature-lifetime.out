@@ -69,10 +69,7 @@ where
     storage_live(_4)
     _4 = &(*x)
     _0 = TraitClause1::accept(move _4)
-    ↳⚡ storage_dead(x)
-        storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(x)
     storage_dead(tupled_args)

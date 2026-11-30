@@ -325,9 +325,10 @@ pub struct CliOpts {
     #[clap(long)]
     #[serde(default)]
     pub reconstruct_matches: bool,
-    /// Ensure all local deallocations are made explicit with `StorageDead` statements. If this flag is not passed,
-    /// every non-return local is implicitly deallocated on function return.
-    /// Note this can add a lot of statements (quadratically-many, because of unwind paths).
+    /// Ensure all local deallocations on function return are made explicit with `StorageDead`
+    /// statements. If this flag is not passed, every non-return local is implicitly deallocated on
+    /// function return. Locals still live when unwinding out of a function are always deallocated
+    /// implicitly.
     #[clap(long)]
     #[serde(default)]
     pub deallocate_all_locals: bool,
@@ -879,7 +880,7 @@ pub struct TranslateOptions {
     pub reconstruct_asserts: bool,
     /// Reconstruct matches on enum variants.
     pub reconstruct_matches: bool,
-    /// Insert the `StorageDead`s that MIR omits for some locals.
+    /// Insert the `StorageDead`s that MIR omits for some locals before function returns.
     pub deallocate_all_locals: bool,
     // Use `DeBruijnVar::Free` for the variables bound in item signatures.
     pub unbind_item_vars: bool,

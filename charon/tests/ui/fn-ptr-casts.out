@@ -112,16 +112,12 @@ fn from_fn_def<'a>(x: &'a u8) -> &'a u8
     storage_live(_10)
     _10 = &(*x)
     _8 = (move _9)<'66>(move _10)
-    ↳⚡ storage_dead(_11)
-        storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     _7 = &(*_8)
     storage_dead(_10)
     storage_dead(_9)
     _4 = (move _5)<'67>(move _6, move _7)
-    ↳⚡ storage_dead(_11)
-        storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_4)
     storage_dead(_7)
     storage_dead(_6)
@@ -157,8 +153,7 @@ fn from_inline_const<'a>(x: &'a u8) -> &'a u8
     storage_live(_5)
     _5 = &(*x)
     _3 = (move _4)<'7>(move _5)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3)
     storage_dead(_5)
     storage_dead(_4)
@@ -211,10 +206,7 @@ where
     storage_live(_3)
     _3 = &(*state)
     _0 = call<'a, '_1, '_2, '2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -233,10 +225,7 @@ extern "rust-call" fn call_once<'a, '_1, '_2>(_1: {closure}<'a, '_1>, _2: (&'_1 
     storage_live(_3)
     _3 = &mut _1
     _0 = call_mut<'a, '_1, '_2, '63>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -258,11 +247,7 @@ fn {as_fn}<'a, '_1, '_2>(arg1: &'_1 u8, arg2: &'_2 u8) -> &'_2 u8
     args = (move arg1, move arg2)
     state = {closure} {  }
     _0 = call_once<'a, '_1, '_2>(move state, move args)
-    ↳⚡ storage_dead(state)
-        storage_dead(args)
-        storage_dead(arg2)
-        storage_dead(arg1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(state)
     storage_dead(args)
     storage_dead(arg2)
@@ -302,9 +287,7 @@ fn from_closure<'a>(x: &'a u8) -> &'a u8
     storage_live(_7)
     _7 = &(*x)
     _4 = (move _5)<'48>(move _6, move _7)
-    ↳⚡ storage_dead(_8)
-        storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_4)
     storage_dead(_7)
     storage_dead(_6)

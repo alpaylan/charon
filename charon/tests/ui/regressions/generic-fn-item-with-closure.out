@@ -95,8 +95,7 @@ where
     _0 = move value
     storage_dead(_closure)
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'0>] value
-    ↳⚡ storage_dead(value)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(value)
     return
 }
@@ -112,9 +111,7 @@ where
 
     storage_live(_0)
     _0 = identity<T>[TraitClause0](move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return

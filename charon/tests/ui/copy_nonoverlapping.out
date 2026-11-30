@@ -63,14 +63,10 @@ where
     storage_live(_4)
     _4 = &(*source) with_metadata(read source.metadata)
     _3 = TraitClause0::clone<'6>(move _4)
-    ↳⚡ storage_dead(source)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     drop[TraitClause1::drop_glue<'7>] (*self)
     ↳⚡ (*self) = move _3
-        storage_dead(source)
-        storage_dead(self)
         unwind_continue
     (*self) = move _3
     _0 = ()
@@ -109,14 +105,10 @@ where
     storage_live(_4)
     _4 = &(*source)
     _3 = impl_Clone_for_usize::clone<'6>(move _4)
-    ↳⚡ storage_dead(source)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     drop[TraitClause0::drop_glue<'7>] (*self)
     ↳⚡ (*self) = move _3
-        storage_dead(source)
-        storage_dead(self)
         unwind_continue
     (*self) = move _3
     _0 = ()
@@ -325,8 +317,7 @@ pub fn is_power_of_two(self: usize) -> bool
     storage_live(_3)
     _3 = copy self
     _2 = count_ones(move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     _0 = move _2 == const 1u32
     storage_dead(_2)
@@ -473,23 +464,11 @@ fn core::panicking::panic_nounwind_fmt::runtime<'_0>(fmt: Arguments<'_0>, force_
         _6 = &(*_7) with_metadata(read _7.metadata)
         storage_live(_8)
         _8 = caller<'23>()
-        ↳⚡ storage_dead(_11)
-            storage_dead(_10)
-            storage_dead(pi)
-            storage_dead(_4)
-            storage_dead(force_no_backtrace)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_live(_9)
         _9 = copy force_no_backtrace
         pi = core::panic::panic_info::{PanicInfo<'a>}::new<'26>(move _6, move _8, const false, move _9)
-        ↳⚡ storage_dead(_11)
-            storage_dead(_10)
-            storage_dead(pi)
-            storage_dead(_4)
-            storage_dead(force_no_backtrace)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_9)
         storage_dead(_8)
         storage_dead(_6)
@@ -499,13 +478,7 @@ fn core::panicking::panic_nounwind_fmt::runtime<'_0>(fmt: Arguments<'_0>, force_
         _11 = &pi
         _10 = &(*_11)
         _0 = core::panicking::panic_nounwind_fmt::runtime::panic_impl<'35, '36>(move _10)
-        ↳⚡ storage_dead(_11)
-            storage_dead(_10)
-            storage_dead(pi)
-            storage_dead(_4)
-            storage_dead(force_no_backtrace)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
     }
     storage_live(_4)
     _4 = abort_immediate()
@@ -533,10 +506,7 @@ pub fn panic_nounwind_fmt<'_0>(fmt: Arguments<'_0>, force_no_backtrace: bool) ->
     storage_dead(_5)
     storage_dead(_4)
     _0 = core::panicking::panic_nounwind_fmt::runtime<'24>(move _3._0, move _3._1)
-    ↳⚡ storage_dead(_3)
-        storage_dead(force_no_backtrace)
-        storage_dead(fmt)
-        unwind_terminate(abi)
+    ↳⚡ unwind_terminate(abi)
 }
 
 // Full name: core::panicking::panic_nounwind
@@ -555,10 +525,7 @@ pub fn panic_nounwind(expr: &'static str) -> !
     storage_live(_4)
     _4 = copy expr
     _3 = from_str<'9>(move _4)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(expr)
-        unwind_terminate(abi)
+    ↳⚡ unwind_terminate(abi)
     storage_dead(_4)
     _2 = panic_nounwind_fmt<'14>(move _3, const false)
     ↳⚡ undefined_behavior
@@ -595,11 +562,7 @@ fn core::mem::alignment::{Alignment}::new_unchecked::precondition_check(align: u
     storage_live(_3)
     _3 = copy align
     _2 = is_power_of_two(move _3)
-    ↳⚡ storage_dead(_6)
-        storage_dead(_5)
-        storage_dead(msg)
-        storage_dead(align)
-        unwind_terminate(abi)
+    ↳⚡ unwind_terminate(abi)
     if move _2 {
     } else {
         storage_dead(_3)
@@ -610,11 +573,7 @@ fn core::mem::alignment::{Alignment}::new_unchecked::precondition_check(align: u
         storage_live(_7)
         _7 = &(*msg) with_metadata(read msg.metadata)
         _6 = from_str<'7>(move _7)
-        ↳⚡ storage_dead(_6)
-            storage_dead(_5)
-            storage_dead(msg)
-            storage_dead(align)
-            unwind_terminate(abi)
+        ↳⚡ unwind_terminate(abi)
         storage_dead(_7)
         _5 = panic_nounwind_fmt<'12>(move _6, const false)
         ↳⚡ undefined_behavior
@@ -643,8 +602,7 @@ pub unsafe fn new_unchecked(align: usize) -> Alignment
     storage_live(_0)
     storage_live(_2)
     _2 = check_language_ub()
-    ↳⚡ storage_dead(align)
-        unwind_continue
+    ↳⚡ unwind_continue
     if move _2 {
         storage_live(_3)
         storage_live(_4)
@@ -678,8 +636,7 @@ pub fn core::mem::alignment::{Alignment}::new(align: usize) -> Option<Alignment>
     storage_live(_3)
     _3 = copy align
     _2 = is_power_of_two(move _3)
-    ↳⚡ storage_dead(align)
-        unwind_continue
+    ↳⚡ unwind_continue
     if move _2 {
     } else {
         storage_dead(_3)
@@ -693,8 +650,7 @@ pub fn core::mem::alignment::{Alignment}::new(align: usize) -> Option<Alignment>
     storage_live(_5)
     _5 = copy align
     _4 = new_unchecked(move _5)
-    ↳⚡ storage_dead(align)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     _0 = Option::Some { _0: move _4 }
     storage_dead(_4)
@@ -859,19 +815,9 @@ pub fn panic_fmt<'_0>(fmt: Arguments<'_0>) -> !
         _5 = &(*_6) with_metadata(read _6.metadata)
         storage_live(_7)
         _7 = caller<'23>()
-        ↳⚡ storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(pi)
-            storage_dead(_3)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
         pi = core::panic::panic_info::{PanicInfo<'a>}::new<'26>(move _5, move _7, const true, const false)
-        ↳⚡ storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(pi)
-            storage_dead(_3)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_7)
         storage_dead(_5)
         storage_dead(_6)
@@ -880,12 +826,7 @@ pub fn panic_fmt<'_0>(fmt: Arguments<'_0>) -> !
         _9 = &pi
         _8 = &(*_9)
         _0 = core::panicking::panic_fmt::panic_impl<'35, '36>(move _8)
-        ↳⚡ storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(pi)
-            storage_dead(_3)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
     }
     storage_live(_3)
     _3 = abort_immediate()
@@ -907,14 +848,10 @@ pub fn panic(expr: &'static str) -> !
     storage_live(_3)
     _3 = copy expr
     _2 = from_str<'9>(move _3)
-    ↳⚡ storage_dead(_2)
-        storage_dead(expr)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     panic(panic_fmt<'14>(move _2))
-    ↳⚡ storage_dead(_2)
-        storage_dead(expr)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: core::option::unwrap_failed
@@ -928,8 +865,7 @@ fn unwrap_failed() -> !
     storage_live(_1)
     _1 = &core::option::unwrap_failed::{promoted_const} with_metadata(const 43usize)
     panic(panic(move _1))
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: core::option::{Option<T>[TraitClause0]}::unwrap
@@ -960,9 +896,7 @@ where
     }
     storage_live(_3)
     _3 = unwrap_failed()
-    ↳⚡ storage_dead(_3)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: core::mem::SizedTypeProperties::ALIGNMENT
@@ -1102,11 +1036,7 @@ where
     storage_live(_16)
     storage_live(_4)
     _4 = check_language_ub()
-    ↳⚡ storage_dead(_16)
-        storage_dead(count)
-        storage_dead(dst)
-        storage_dead(src)
-        unwind_continue
+    ↳⚡ unwind_continue
     if move _4 {
         storage_live(_5)
         storage_live(_6)
@@ -1121,18 +1051,10 @@ where
         storage_dead(_9)
         storage_live(_10)
         _10 = core::mem::size_of<T>[TraitClause0]()
-        ↳⚡ storage_dead(_16)
-            storage_dead(count)
-            storage_dead(dst)
-            storage_dead(src)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_live(_11)
         _11 = core::mem::align_of<T>[TraitClause0]()
-        ↳⚡ storage_dead(_16)
-            storage_dead(count)
-            storage_dead(dst)
-            storage_dead(src)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_live(_12)
         _12 = copy count
         _5 = core::ptr::copy_nonoverlapping::precondition_check(move _6, move _8, move _10, move _11, move _12)
@@ -1186,9 +1108,7 @@ where
     storage_live(_5)
     _5 = &raw mut (*x)
     _3 = core::ptr::copy_nonoverlapping<T>[TraitClause0](move _4, move _5, const 1usize)
-    ↳⚡ storage_dead(y)
-        storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     storage_dead(_3)

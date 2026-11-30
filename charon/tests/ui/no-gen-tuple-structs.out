@@ -142,17 +142,11 @@ where
     storage_dead(_4)
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'0>] _3
     ↳⚡ conditional_drop[{built_in impl Destruct for T}::drop_glue<'2>] x
-        ↳⚡ storage_dead(y)
-            storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(y)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_3)
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'1>] x
-    ↳⚡ storage_dead(y)
-        storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(y)
     storage_dead(x)
     return
@@ -211,15 +205,12 @@ where
     _3 = (const 0u32, const true)
     _0 = TraitClause1::call<'3>(move _2, move _3)
     ↳⚡ conditional_drop[{built_in impl Destruct for T0}::drop_glue<'4>] f
-        ↳⚡ storage_dead(f)
-            unwind_terminate(in_cleanup)
-        storage_dead(f)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     conditional_drop[{built_in impl Destruct for T0}::drop_glue<'5>] f
-    ↳⚡ storage_dead(f)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(f)
     return
 }
@@ -281,10 +272,7 @@ where
     storage_live(_3)
     _3 = &(*state)
     _0 = call<'_0, '2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -303,10 +291,7 @@ extern "rust-call" fn call_once<'_0>(_1: {closure}<'_0>, _2: (u32, bool)) -> u32
     storage_live(_3)
     _3 = &mut _1
     _0 = call_mut<'_0, '8>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -359,8 +344,7 @@ fn use_closure(z: u32) -> u32
     _2 = {closure} { _0: move _3 }
     storage_dead(_3)
     _0 = call_closure<{closure}<'16>>[{built_in impl Sized for {closure}<'16>}, impl_Fn_unit_for_closure<'16>](move _2)
-    ↳⚡ storage_dead(z)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(z)
     return

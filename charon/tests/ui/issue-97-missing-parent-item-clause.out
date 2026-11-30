@@ -48,8 +48,7 @@ where
 
     storage_live(_0)
     panic(unimplemented_default_msg())
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: test_crate::{impl Ord for u32}
@@ -71,8 +70,7 @@ pub fn test(tree: AVLTree<u32>[{built_in impl Sized for u32}])
     storage_live(_3)
     _3 = &two-phase-mut tree
     _2 = insert<'5, u32>[{built_in impl Sized for u32}, impl_Ord_for_u32](move _3)
-    ↳⚡ storage_dead(tree)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     _0 = ()

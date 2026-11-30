@@ -51,9 +51,7 @@ fn impl_Trait_for_i32::comsume::{vtable_method}<'_0>(_1: &'_0 (dyn Trait<Item = 
     storage_live(_2)
     _2 = concretize<&'_0 i32>(move _1)
     _0 = impl_Trait_for_i32::comsume<'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -107,9 +105,7 @@ fn impl_Trait_for_usize::comsume::{vtable_method}<'_0>(_1: &'_0 (dyn Trait<Item 
     storage_live(_2)
     _2 = concretize<&'_0 usize>(move _1)
     _0 = impl_Trait_for_usize::comsume<'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -202,19 +198,7 @@ fn main()
     storage_live(_14)
     _14 = cast<fn(&'16 (dyn Trait<Item = bool> + '17))>(move _13)
     _4 = (read _14)(move _5)
-    ↳⚡ storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(_18)
     storage_live(_21)
     storage_live(_22)
@@ -241,19 +225,7 @@ fn main()
     storage_live(_16)
     _16 = cast<fn(&'26 (dyn Trait<Item = u32> + '27))>(move _15)
     _9 = (read _16)(move _10)
-    ↳⚡ storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_10)
     storage_dead(_9)
     _0 = ()

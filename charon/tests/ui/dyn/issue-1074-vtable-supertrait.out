@@ -66,9 +66,7 @@ fn {vtable_method}<'_0>(_1: &'_0 (dyn MyTrait))
     storage_live(_2)
     _2 = concretize<&'_0 MyStruct>(move _1)
     _0 = foo<'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -139,12 +137,7 @@ fn main()
     storage_live(_7)
     _7 = vtable_lookup<method_foo>(read _5.metadata)
     _4 = (read _7)<'21>(move _5)
-    ↳⚡ storage_dead(_6)
-        storage_dead(_10)
-        storage_dead(_9)
-        storage_dead(_8)
-        storage_dead(_7)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ()

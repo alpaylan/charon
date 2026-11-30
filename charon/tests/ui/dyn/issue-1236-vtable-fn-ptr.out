@@ -64,8 +64,6 @@ fn {vtable_method}<'_0>(_1: &'_0 (dyn Foo))
     }
 
     bb2 (cleanup): {
-        storage_dead(_2);
-        storage_dead(_1);
         unwind_continue;
     }
 }
@@ -150,8 +148,6 @@ fn main()
     }
 
     bb2 (cleanup): {
-        storage_dead(_8);
-        storage_dead(_7);
         unwind_continue;
     }
 }

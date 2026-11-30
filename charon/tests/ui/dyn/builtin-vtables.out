@@ -140,9 +140,7 @@ extern "rust-call" fn {impl FnOnce<(u32,)> for some_fn}::call_once(_1: some_fn, 
 
     storage_live(_0)
     _0 = some_fn(move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -160,10 +158,7 @@ extern "rust-call" fn {impl FnOnce<(u32,)> for some_fn}::{vtable_method}(_1: *mu
     storage_live(_3)
     _3 = concretize<*mut some_fn>(move _1)
     _0 = {impl FnOnce<(u32,)> for some_fn}::call_once(move (*_3), move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -198,9 +193,7 @@ extern "rust-call" fn {impl FnMut<(u32,)> for some_fn}::call_mut<'_0>(_1: &'_0 m
 
     storage_live(_0)
     _0 = some_fn(move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -218,10 +211,7 @@ extern "rust-call" fn {impl FnMut<(u32,)> for some_fn}::{vtable_method}<'_0>(_1:
     storage_live(_3)
     _3 = concretize<&'_0 mut some_fn>(move _1)
     _0 = {impl FnMut<(u32,)> for some_fn}::call_mut<'_0>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -256,9 +246,7 @@ extern "rust-call" fn {impl Fn<(u32,)> for some_fn}::call<'_0>(_1: &'_0 some_fn,
 
     storage_live(_0)
     _0 = some_fn(move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -276,10 +264,7 @@ extern "rust-call" fn {impl Fn<(u32,)> for some_fn}::{vtable_method}<'_0>(_1: &'
     storage_live(_3)
     _3 = concretize<&'_0 some_fn>(move _1)
     _0 = {impl Fn<(u32,)> for some_fn}::call<'_0>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -347,8 +332,7 @@ where
     storage_live(_0)
     _0 = move x
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'0>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -364,9 +348,7 @@ where
 
     storage_live(_0)
     _0 = generic_fn<T>[TraitClause0](move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -386,10 +368,7 @@ where
     storage_live(_3)
     _3 = concretize<*mut generic_fn<T>[TraitClause0]>(move _1)
     _0 = {impl FnOnce<(T,)> for generic_fn<T>[TraitClause0]}::call_once<T>[TraitClause0](move (*_3), move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -433,9 +412,7 @@ where
 
     storage_live(_0)
     _0 = generic_fn<T>[TraitClause0](move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -456,10 +433,7 @@ where
     storage_live(_3)
     _3 = concretize<&'_0 mut generic_fn<T>[TraitClause0]>(move _1)
     _0 = {impl FnMut<(T,)> for generic_fn<T>[TraitClause0]}::call_mut<'_0, T>[TraitClause0](move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -503,9 +477,7 @@ where
 
     storage_live(_0)
     _0 = generic_fn<T>[TraitClause0](move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -526,10 +498,7 @@ where
     storage_live(_3)
     _3 = concretize<&'_0 generic_fn<T>[TraitClause0]>(move _1)
     _0 = {impl Fn<(T,)> for generic_fn<T>[TraitClause0]}::call<'_0, T>[TraitClause0](move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -634,10 +603,7 @@ extern "rust-call" fn impl_FnMut_tuple_for_closure::call_mut<'_0>(state: &'_0 mu
     storage_live(_3)
     _3 = &(*state)
     _0 = impl_Fn_tuple_for_closure::call<'2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -656,10 +622,7 @@ extern "rust-call" fn impl_FnOnce_tuple_for_closure::call_once(_1: {closure}, _2
     storage_live(_3)
     _3 = &mut _1
     _0 = impl_FnMut_tuple_for_closure::call_mut<'3>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -678,10 +641,7 @@ extern "rust-call" fn impl_FnOnce_tuple_for_closure::{vtable_method}(_1: *mut (d
     storage_live(_3)
     _3 = concretize<*mut {closure}>(move _1)
     _0 = impl_FnOnce_tuple_for_closure::call_once(move (*_3), move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -719,10 +679,7 @@ extern "rust-call" fn impl_FnMut_tuple_for_closure::{vtable_method}<'_0>(_1: &'_
     storage_live(_3)
     _3 = concretize<&'_0 mut {closure}>(move _1)
     _0 = impl_FnMut_tuple_for_closure::call_mut<'_0>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -760,10 +717,7 @@ extern "rust-call" fn impl_Fn_tuple_for_closure::{vtable_method}<'_0>(_1: &'_0 (
     storage_live(_3)
     _3 = concretize<&'_0 {closure}>(move _1)
     _0 = impl_Fn_tuple_for_closure::call<'_0>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -869,19 +823,7 @@ fn main()
     _2 = unsize_cast<&'22 (dyn Fn<(u32,), ImpliedClause1::ImpliedClause1::Output = u32> + '23), &{impl Fn<(u32,)> for some_fn}::{vtable}>(move _3)
     storage_dead(_3)
     _1 = takes_fn<'27>(move _2)
-    ↳⚡ storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(_17)
     storage_live(_21)
     storage_live(_22)
@@ -901,19 +843,7 @@ fn main()
     _6 = unsize_cast<&'29 (dyn Fn<(u32,), ImpliedClause1::ImpliedClause1::Output = u32> + '30), &impl_Fn_tuple_for_closure::{vtable}>(move _7)
     storage_dead(_7)
     _5 = takes_fn<'33>(move _6)
-    ↳⚡ storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(_18)
     storage_live(_23)
     storage_live(_24)
@@ -934,19 +864,7 @@ fn main()
     _10 = unsize_cast<&'35 (dyn Fn<(u32,), ImpliedClause1::ImpliedClause1::Output = u32> + '36), &{impl Fn<(T,)> for generic_fn<T>[TraitClause0]}::{vtable}<u32>[{built_in impl Sized for u32}]>(move _11)
     storage_dead(_11)
     _9 = takes_fn<'39>(move _10)
-    ↳⚡ storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_10)
     storage_dead(_12)
     storage_dead(_9)

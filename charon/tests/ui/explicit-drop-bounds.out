@@ -69,8 +69,7 @@ where
     storage_live(_0)
     _0 = ()
     drop[TraitClause2::drop_glue<'0>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -87,8 +86,7 @@ where
     storage_live(_0)
     _0 = ()
     drop[TraitClause1::drop_glue<'0>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -123,16 +121,10 @@ where
     _0 = ()
     drop[TraitClause4::drop_glue<'0>] _y
     ↳⚡ drop[TraitClause3::drop_glue<'2>] _x
-        ↳⚡ storage_dead(_y)
-            storage_dead(_x)
-            unwind_terminate(in_cleanup)
-        storage_dead(_y)
-        storage_dead(_x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     drop[TraitClause3::drop_glue<'1>] _x
-    ↳⚡ storage_dead(_y)
-        storage_dead(_x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_y)
     storage_dead(_x)
     return

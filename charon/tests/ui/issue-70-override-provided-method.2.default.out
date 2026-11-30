@@ -34,16 +34,14 @@ where
     storage_live(_3)
     _3 = &(*self) with_metadata(read self.metadata)
     _2 = TraitClause0::required<'5>(move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_live(_4)
     storage_live(_5)
     _5 = &(*self) with_metadata(read self.metadata)
     _4 = TraitClause0::provided2<'7>(move _5)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ()
@@ -68,16 +66,14 @@ where
     storage_live(_3)
     _3 = &(*self) with_metadata(read self.metadata)
     _2 = TraitClause0::required<'5>(move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_live(_4)
     storage_live(_5)
     _5 = &(*self) with_metadata(read self.metadata)
     _4 = TraitClause0::provided1<'7>(move _5)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ()
@@ -103,16 +99,14 @@ fn impl_Trait_for_Foo::provided1<'_0>(self: &'_0 Foo)
     storage_live(_3)
     _3 = &(*self)
     _2 = impl_Trait_for_Foo::required<'5>(move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_live(_4)
     storage_live(_5)
     _5 = &(*self)
     _4 = impl_Trait_for_Foo::provided2<'7>(move _5)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ()
@@ -135,16 +129,14 @@ fn impl_Trait_for_Foo::provided2<'_0>(self: &'_0 Foo)
     storage_live(_3)
     _3 = &(*self)
     _2 = impl_Trait_for_Foo::required<'5>(move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_live(_4)
     storage_live(_5)
     _5 = &(*self)
     _4 = impl_Trait_for_Foo::provided1<'7>(move _5)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ()
@@ -165,8 +157,7 @@ fn impl_Trait_for_Foo::required<'_0>(self: &'_0 Foo)
     storage_live(_3)
     _3 = &(*self)
     _2 = impl_Trait_for_Foo::provided1<'6>(move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     _0 = ()
@@ -201,16 +192,14 @@ fn impl_Trait_for_Bar::provided2<'_0>(self: &'_0 Bar)
     storage_live(_3)
     _3 = &(*self)
     _2 = impl_Trait_for_Bar::required<'5>(move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_live(_4)
     storage_live(_5)
     _5 = &(*self)
     _4 = impl_Trait_for_Bar::provided1<'7>(move _5)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ()
@@ -231,8 +220,7 @@ fn impl_Trait_for_Bar::required<'_0>(self: &'_0 Bar)
     storage_live(_3)
     _3 = &(*self)
     _2 = impl_Trait_for_Bar::provided2<'6>(move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     _0 = ()
@@ -253,8 +241,7 @@ fn impl_Trait_for_Bar::provided1<'_0>(self: &'_0 Bar)
     storage_live(_3)
     _3 = &(*self)
     _2 = impl_Trait_for_Bar::provided2<'6>(move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     _0 = ()

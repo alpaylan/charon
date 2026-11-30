@@ -134,13 +134,9 @@ fn panic2()
     storage_live(_2)
     _2 = &test_crate::panic2::{promoted_const} with_metadata(const 5usize)
     _1 = from_str<'0>(move _2)
-    ↳⚡ storage_dead(_1)
-        storage_dead(_2)
-        unwind_continue
+    ↳⚡ unwind_continue
     panic(panic_fmt<'11>(move _1))
-    ↳⚡ storage_dead(_1)
-        storage_dead(_2)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 pub const test_crate::panic3::{promoted_const}: str = "O no!" with_metadata(5usize)
@@ -157,13 +153,9 @@ fn panic3()
     storage_live(_2)
     _2 = &test_crate::panic3::{promoted_const} with_metadata(const 5usize)
     _1 = from_str_nonconst<'0>(move _2)
-    ↳⚡ storage_dead(_1)
-        storage_dead(_2)
-        unwind_continue
+    ↳⚡ unwind_continue
     panic(panic_fmt<'11>(move _1))
-    ↳⚡ storage_dead(_1)
-        storage_dead(_2)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 pub const test_crate::panic4::{promoted_const}: str = "assertion failed: false" with_metadata(23usize)
@@ -181,8 +173,7 @@ fn panic4()
     storage_live(_2)
     _2 = &test_crate::panic4::{promoted_const} with_metadata(const 23usize)
     assert(move _1 == true) else panic(panic(move _2))
-    ↳⚡ storage_dead(_2)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     _0 = ()
     storage_dead(_2)
@@ -208,13 +199,9 @@ fn panic5()
         storage_live(_3)
         _3 = &test_crate::panic5::{promoted_const} with_metadata(const 13usize)
         _2 = from_str<'0>(move _3)
-        ↳⚡ storage_dead(_2)
-            storage_dead(_3)
-            unwind_continue
+        ↳⚡ unwind_continue
         panic(panic_fmt<'11>(move _2))
-        ↳⚡ storage_dead(_2)
-            storage_dead(_3)
-            unwind_continue
+        ↳⚡ unwind_continue
     }
     storage_dead(_1)
     _0 = ()
@@ -247,13 +234,9 @@ fn panic7()
     storage_live(_2)
     _2 = &test_crate::panic7::{promoted_const} with_metadata(const 58usize)
     _1 = from_str_nonconst<'0>(move _2)
-    ↳⚡ storage_dead(_1)
-        storage_dead(_2)
-        unwind_continue
+    ↳⚡ unwind_continue
     panic(panic_fmt<'11>(move _1))
-    ↳⚡ storage_dead(_1)
-        storage_dead(_2)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: test_crate::panic8
@@ -278,8 +261,7 @@ fn panic9()
     storage_live(_1)
     _1 = &test_crate::panic9::{promoted_const} with_metadata(const 14usize)
     panic(begin_panic<&'18 str>[{built_in impl Sized for &'18 str}, impl_Any_for_T<&'18 str>[{built_in impl MetaSized for &'18 str}], impl_Send_for_ref<'18, str>[{built_in impl Sync for str}]](move _1))
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 

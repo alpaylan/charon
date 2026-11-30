@@ -56,9 +56,7 @@ where
 
     storage_live(_0)
     _0 = (move _1)<'3>(move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return

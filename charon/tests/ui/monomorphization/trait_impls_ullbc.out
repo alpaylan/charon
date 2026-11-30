@@ -77,9 +77,6 @@ fn do_test::<bool>(init: bool, expected: bool)
     }
 
     bb4 (cleanup): {
-        storage_dead(expected);
-        storage_dead(init);
-        storage_dead(_6);
         unwind_continue;
     }
 }

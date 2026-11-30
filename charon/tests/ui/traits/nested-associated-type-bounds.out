@@ -102,15 +102,12 @@ where
     _2 = &(*_3) with_metadata(read _3.metadata)
     _0 = needs_bound<'6, TraitClause1::ImpliedClause2::Item>[TraitClause1::ImpliedClause2::ImpliedClause1, TraitClause1::ImpliedClause3](move _2)
     ↳⚡ conditional_drop[{built_in impl Destruct for TraitClause1::ImpliedClause2::Item}::drop_glue<'7>] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     storage_dead(_3)
     conditional_drop[{built_in impl Destruct for TraitClause1::ImpliedClause2::Item}::drop_glue<'8>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -134,15 +131,12 @@ where
     _2 = &(*_3) with_metadata(read _3.metadata)
     _0 = needs_bound<'6, TraitClause2::Item>[TraitClause2::ImpliedClause1, TraitClause1::ImpliedClause3](move _2)
     ↳⚡ conditional_drop[{built_in impl Destruct for TraitClause2::Item}::drop_glue<'7>] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     storage_dead(_3)
     conditional_drop[{built_in impl Destruct for TraitClause2::Item}::drop_glue<'8>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -164,9 +158,7 @@ where
     storage_live(_2)
     _2 = needs_sized<TraitClause1::A>[TraitClause1::ImpliedClause1]()
     ↳⚡ conditional_drop[{built_in impl Destruct for TraitClause2::Item}::drop_glue<'3>] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     storage_live(_3)
@@ -175,15 +167,12 @@ where
     _3 = &(*_4) with_metadata(read _4.metadata)
     _0 = needs_bound<'7, TraitClause2::Item>[TraitClause2::ImpliedClause1, TraitClause1::ImpliedClause3](move _3)
     ↳⚡ conditional_drop[{built_in impl Destruct for TraitClause2::Item}::drop_glue<'3>] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_3)
     storage_dead(_4)
     conditional_drop[{built_in impl Destruct for TraitClause2::Item}::drop_glue<'8>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }

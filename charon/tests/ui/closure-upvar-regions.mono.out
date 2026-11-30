@@ -110,9 +110,7 @@ where
     storage_live(_5)
     _5 = ()
     _3 = {impl Fn<()> for test_crate::captured_closure::{closure}<'a, '_1, '_2>}::call<'27, '28, '29, '35>(move _4, move _5)
-    ↳⚡ storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3)
     storage_dead(_5)
     storage_dead(_4)
@@ -169,8 +167,7 @@ pub fn captured_generic_closure<'a>(x: &'a u8) -> test_crate::captured_generic_c
     storage_live(_3)
     _3 = copy x
     inner = generic_closure::<&'_ u8>(move _3)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     fake_read(inner)
     _0 = test_crate::captured_generic_closure::{closure} { _0: move inner }
@@ -200,9 +197,7 @@ where
     storage_live(_5)
     _5 = ()
     _3 = {impl Fn<()> for test_crate::generic_closure::{closure}::<&'_ u8>}::call::<&'_ u8><'13>(move _4, move _5)
-    ↳⚡ storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3)
     storage_dead(_5)
     storage_dead(_4)
@@ -248,10 +243,7 @@ extern "rust-call" fn {impl Fn<(&'_ u8,)> for test_crate::captured_fn_ptr::{clos
     storage_live(_6)
     _6 = &(*x)
     _4 = (move _5)<'7>(move _6)
-    ↳⚡ storage_dead(x)
-        storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_4)
     storage_dead(_6)
     storage_dead(_5)
@@ -304,10 +296,7 @@ where
     storage_live(_5)
     _5 = &(*x)
     _0 = (move _4)<'28>(move _5)
-    ↳⚡ storage_dead(x)
-        storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     storage_dead(x)
@@ -380,8 +369,7 @@ pub fn captured_assoc_closure<'a>(x: &'a u8) -> test_crate::captured_assoc_closu
     storage_live(_3)
     _3 = &(*x)
     inner = generic_assoc_closure::<()><'18>(move _3)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     fake_read(inner)
     _0 = test_crate::captured_assoc_closure::{closure} { _0: move inner }
@@ -411,9 +399,7 @@ where
     storage_live(_5)
     _5 = ()
     _3 = {impl Fn<()> for test_crate::generic_assoc_closure::{closure}::<()><'a, '_1, '_2>}::call::<()><'26, '27, '28, '34>(move _4, move _5)
-    ↳⚡ storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3)
     storage_dead(_5)
     storage_dead(_4)

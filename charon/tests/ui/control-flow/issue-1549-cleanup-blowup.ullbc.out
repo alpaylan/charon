@@ -71,9 +71,6 @@ unsafe fn drop_glue<'_0>(_1: &'_0 mut Ticket)
     }
 
     bb2 (cleanup): {
-        storage_dead(_3);
-        storage_dead(_2);
-        storage_dead(_1);
         unwind_continue;
     }
 }
@@ -209,32 +206,22 @@ pub fn cleanup_dag(fail: bool, tag: u8) -> u8
     }
 
     bb13 (cleanup): {
-        storage_dead(tag);
-        storage_dead(fail);
         unwind_continue;
     }
 
     bb14 (terminate): {
-        storage_dead(tag);
-        storage_dead(fail);
         unwind_terminate(in_cleanup);
     }
 
     bb15 (terminate): {
-        storage_dead(tag);
-        storage_dead(fail);
         unwind_terminate(in_cleanup);
     }
 
     bb16 (terminate): {
-        storage_dead(tag);
-        storage_dead(fail);
         unwind_terminate(in_cleanup);
     }
 
     bb17 (terminate): {
-        storage_dead(tag);
-        storage_dead(fail);
         unwind_terminate(in_cleanup);
     }
 }

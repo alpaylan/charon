@@ -18,8 +18,7 @@ pub fn deref_box(b: Box::<u32, Global>) -> u32
     storage_live(_0)
     _0 = copy (*b)
     drop[drop_glue::<u32, Global><'0>] b
-    ↳⚡ storage_dead(b)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(b)
     return
 }

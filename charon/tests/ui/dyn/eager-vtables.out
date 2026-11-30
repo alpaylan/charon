@@ -78,9 +78,7 @@ where
     _5 = &test_crate::impl_Debug_for_S::fmt::{promoted_const} with_metadata(const 1usize)
     _4 = &(*_5) with_metadata(read _5.metadata)
     _0 = write_str<'2, '28, '29>(move _3, move _4)
-    ↳⚡ storage_dead(f)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     storage_dead(_3)
@@ -118,9 +116,7 @@ fn {vtable_method}<'_0>(_1: &'_0 (dyn Foo))
     storage_live(_2)
     _2 = concretize<&'_0 ()>(move _1)
     _0 = bar<'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -176,11 +172,7 @@ fn main()
     _3 = move _4
     _2 = &(*_3)
     _1 = bar<'7>(move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_6)
-        storage_dead(_5)
-        storage_dead(_4)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     _0 = ()

@@ -60,9 +60,7 @@ where
     }
     storage_dead(_3)
     conditional_drop[TraitClause1::drop_glue<'0>] t
-    ↳⚡ storage_dead(t)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(t)
     storage_dead(self)
     return
@@ -100,9 +98,7 @@ where
     storage_live(_5)
     _5 = &(*other) with_metadata(read other.metadata)
     _3 = TraitClause0::eq<'8, '9>(move _4, move _5)
-    ↳⚡ storage_dead(other)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ~(move _3)
@@ -245,19 +241,9 @@ pub fn panic_fmt<'_0>(fmt: Arguments<'_0>) -> !
         _5 = &(*_6) with_metadata(read _6.metadata)
         storage_live(_7)
         _7 = caller<'23>()
-        ↳⚡ storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(pi)
-            storage_dead(_3)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
         pi = new<'26>(move _5, move _7, const true, const false)
-        ↳⚡ storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(pi)
-            storage_dead(_3)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_7)
         storage_dead(_5)
         storage_dead(_6)
@@ -266,12 +252,7 @@ pub fn panic_fmt<'_0>(fmt: Arguments<'_0>) -> !
         _9 = &pi
         _8 = &(*_9)
         _0 = core::panicking::panic_fmt::panic_impl<'35, '36>(move _8)
-        ↳⚡ storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(pi)
-            storage_dead(_3)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
     }
     storage_live(_3)
     _3 = abort_immediate()
@@ -293,14 +274,10 @@ pub fn panic(expr: &'static str) -> !
     storage_live(_3)
     _3 = copy expr
     _2 = from_str<'9>(move _3)
-    ↳⚡ storage_dead(_2)
-        storage_dead(expr)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     panic(panic_fmt<'14>(move _2))
-    ↳⚡ storage_dead(_2)
-        storage_dead(expr)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 pub fn core::num::{u64}::MAX() -> u64
@@ -407,9 +384,7 @@ pub fn from(small: i32) -> i64
         storage_live(_11)
         _11 = &core::convert::num::impl_From_i32_for_i64::from::{promoted_const} with_metadata(const 58usize)
         assert(move _3 == true) else panic(panic(move _11))
-        ↳⚡ storage_dead(_12)
-            storage_dead(_11)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_5)
         storage_dead(_4)
         storage_dead(_3)
@@ -428,9 +403,7 @@ pub fn from(small: i32) -> i64
         storage_live(_12)
         _12 = &core::convert::num::impl_From_i32_for_i64::from::{promoted_const#1} with_metadata(const 58usize)
         assert(move _7 == true) else panic(panic(move _12))
-        ↳⚡ storage_dead(_12)
-            storage_dead(_11)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_9)
         storage_dead(_8)
         storage_dead(_7)
@@ -571,36 +544,24 @@ fn use_inlines() -> u32
     storage_live(_2)
     storage_live(_3)
     _3 = inline_always()
-    ↳⚡ storage_dead(_9)
-        storage_dead(_7)
-        storage_dead(_5)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(_4)
     _4 = inline_sometimes()
-    ↳⚡ storage_dead(_9)
-        storage_dead(_7)
-        storage_dead(_5)
-        unwind_continue
+    ↳⚡ unwind_continue
     _5 = copy _3 panic.+ copy _4
     _2 = move _5
     storage_dead(_4)
     storage_dead(_3)
     storage_live(_6)
     _6 = inline_never()
-    ↳⚡ storage_dead(_9)
-        storage_dead(_7)
-        storage_dead(_5)
-        unwind_continue
+    ↳⚡ unwind_continue
     _7 = copy _2 panic.+ copy _6
     _1 = move _7
     storage_dead(_6)
     storage_dead(_2)
     storage_live(_8)
     _8 = inline_generic<bool>[{built_in impl Sized for bool}]()
-    ↳⚡ storage_dead(_9)
-        storage_dead(_7)
-        storage_dead(_5)
-        unwind_continue
+    ↳⚡ unwind_continue
     _9 = copy _1 panic.+ copy _8
     _0 = move _9
     storage_dead(_8)
@@ -625,8 +586,7 @@ fn bool_to_opt(b: bool) -> Option<()>[{built_in impl Sized for ()}]
     storage_live(_3)
     _3 = ()
     _0 = then_some<()>[{built_in impl Sized for ()}, {built_in impl Destruct for ()}](move _2, move _3)
-    ↳⚡ storage_dead(b)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(b)
@@ -644,8 +604,7 @@ fn convert(x: i32) -> i64
     storage_live(_2)
     _2 = copy x
     _0 = from(move _2)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(x)
     return
@@ -660,8 +619,7 @@ fn vec(_x: Vec<u32>[{built_in impl Sized for u32}, {built_in impl Sized for Glob
     storage_live(_0)
     _0 = ()
     conditional_drop[drop_glue<'0, u32, Global>[{built_in impl Sized for u32}, {built_in impl Sized for Global}]] _x
-    ↳⚡ storage_dead(_x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_x)
     return
 }
@@ -688,8 +646,7 @@ where
     storage_live(_0)
     _0 = ()
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'0>] _x
-    ↳⚡ storage_dead(_x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_x)
     return
 }

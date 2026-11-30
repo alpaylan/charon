@@ -39,10 +39,7 @@ extern "rust-call" fn call_mut::<()><'_0>(state: &'_0 mut {closure}::<()>, args:
     storage_live(_3)
     _3 = &(*state)
     _0 = call::<()><'2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -61,10 +58,7 @@ extern "rust-call" fn call_once::<()>(_1: {closure}::<()>, _2: ((),))
     storage_live(_3)
     _3 = &mut _1
     _0 = call_mut::<()><'5>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -85,10 +79,7 @@ fn {as_fn}::<()>(arg1: ())
     args = (move arg1,)
     state = {closure}::<()> {  }
     _0 = call_once::<()>(move state, move args)
-    ↳⚡ storage_dead(state)
-        storage_dead(args)
-        storage_dead(arg1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(state)
     storage_dead(args)
     storage_dead(arg1)
@@ -115,8 +106,7 @@ fn foo::<()>(x: ())
     storage_live(_4)
     _4 = ()
     _0 = (move _3)(move _4)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(f)

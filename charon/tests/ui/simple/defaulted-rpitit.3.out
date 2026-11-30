@@ -75,8 +75,7 @@ where
 
     storage_live(_0)
     _0 = empty<T>[TraitClause0::ImpliedClause1]()
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(self)
     return
 }
@@ -91,8 +90,7 @@ where
 
     storage_live(_0)
     _0 = empty<T>[TraitClause0]()
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(self)
     return
 }

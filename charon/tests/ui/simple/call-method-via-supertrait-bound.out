@@ -96,16 +96,13 @@ where
     _3 = &x
     _2 = method<'5, T>[TraitClause0, TraitClause1::ImpliedClause1](move _3)
     ↳⚡ conditional_drop[{built_in impl Destruct for T}::drop_glue<'6>] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     _0 = ()
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'7>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }

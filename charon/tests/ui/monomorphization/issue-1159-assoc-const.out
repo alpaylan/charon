@@ -106,8 +106,7 @@ pub fn entry(x: u64) -> u64
     storage_live(_2)
     _2 = copy x
     _0 = op(move _2)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(x)
     return

@@ -90,8 +90,7 @@ where
     storage_live(_4)
     _4 = ()
     _0 = {impl Fn<()> for test_crate::foo::{closure}<'a, '_1, '_2, '_3, T>[TraitClause0, TraitClause1]}::call<'51, '52, '53, '54, '72, T>[TraitClause0, TraitClause1](move _3, move _4)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(f)

@@ -141,13 +141,10 @@ where
     storage_live(_0)
     drop[{built_in impl Destruct for A}::drop_glue<'2>] (*_1)._0
     ↳⚡ drop[{built_in impl Destruct for B}::drop_glue<'4>] (*_1)._1
-        ↳⚡ storage_dead(_1)
-            unwind_terminate(in_cleanup)
-        storage_dead(_1)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     drop[{built_in impl Destruct for B}::drop_glue<'3>] (*_1)._1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = ()
     storage_dead(_1)
     return
@@ -222,8 +219,7 @@ pub fn test_bool_trait_bool(x: bool) -> bool
     storage_live(_3)
     _3 = &x
     _2 = impl_BoolTrait_for_bool::get_bool<'6>(move _3)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     if move _2 {
     } else {
         storage_dead(_3)
@@ -236,8 +232,7 @@ pub fn test_bool_trait_bool(x: bool) -> bool
     storage_live(_4)
     _4 = &x
     _0 = impl_BoolTrait_for_bool::ret_true<'10>(move _4)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_2)
     storage_dead(x)
@@ -311,9 +306,7 @@ where
     _3 = &x
     _2 = impl_BoolTrait_for_Option::get_bool<'6, T>[TraitClause0](move _3)
     ↳⚡ conditional_drop[impl_Destruct_for_Option::drop_glue<'7, T>[TraitClause0]] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     if move _2 {
         storage_dead(_3)
@@ -321,9 +314,7 @@ where
         _4 = &x
         _0 = impl_BoolTrait_for_Option::ret_true<'11, T>[TraitClause0](move _4)
         ↳⚡ conditional_drop[impl_Destruct_for_Option::drop_glue<'7, T>[TraitClause0]] x
-            ↳⚡ storage_dead(x)
-                unwind_terminate(in_cleanup)
-            storage_dead(x)
+            ↳⚡ unwind_terminate(in_cleanup)
             unwind_continue
         storage_dead(_4)
     } else {
@@ -332,8 +323,7 @@ where
     }
     storage_dead(_2)
     conditional_drop[impl_Destruct_for_Option::drop_glue<'12, T>[TraitClause0]] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -353,14 +343,11 @@ where
     _2 = &x
     _0 = TraitClause1::get_bool<'3>(move _2)
     ↳⚡ conditional_drop[{built_in impl Destruct for T}::drop_glue<'4>] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'5>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -413,15 +400,9 @@ where
     _3 = move self._0
     _2 = TraitClause1::to_u64(move _3)
     ↳⚡ conditional_drop[{built_in impl Destruct for A}::drop_glue<'0>] _3
-        ↳⚡ storage_dead(_6)
-            storage_dead(self)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[impl_Destruct_for_tuple::drop_glue<'1, A, A>[TraitClause0]] self
-        ↳⚡ storage_dead(_6)
-            storage_dead(self)
-            unwind_terminate(in_cleanup)
-        storage_dead(_6)
-        storage_dead(self)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_3)
     storage_live(_4)
@@ -429,15 +410,9 @@ where
     _5 = move self._1
     _4 = TraitClause1::to_u64(move _5)
     ↳⚡ conditional_drop[{built_in impl Destruct for A}::drop_glue<'2>] _5
-        ↳⚡ storage_dead(_6)
-            storage_dead(self)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[impl_Destruct_for_tuple::drop_glue<'1, A, A>[TraitClause0]] self
-        ↳⚡ storage_dead(_6)
-            storage_dead(self)
-            unwind_terminate(in_cleanup)
-        storage_dead(_6)
-        storage_dead(self)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_5)
     _6 = copy _2 panic.+ copy _4
@@ -445,9 +420,7 @@ where
     storage_dead(_4)
     storage_dead(_2)
     conditional_drop[impl_Destruct_for_tuple::drop_glue<'3, A, A>[TraitClause0]] self
-    ↳⚡ storage_dead(_6)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     storage_dead(self)
     return
@@ -478,17 +451,13 @@ where
     _2 = move x
     _0 = impl_ToU64_for_tuple::to_u64<T>[TraitClause0, TraitClause1](move _2)
     ↳⚡ conditional_drop[impl_Destruct_for_tuple::drop_glue<'0, T, T>[TraitClause0]] _2
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[impl_Destruct_for_tuple::drop_glue<'2, T, T>[TraitClause0]] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[impl_Destruct_for_tuple::drop_glue<'1, T, T>[TraitClause0]] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -508,17 +477,13 @@ where
     _2 = move x
     _0 = TraitClause1::to_u64(move _2)
     ↳⚡ conditional_drop[impl_Destruct_for_tuple::drop_glue<'0, T, T>[TraitClause0]] _2
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[impl_Destruct_for_tuple::drop_glue<'2, T, T>[TraitClause0]] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[impl_Destruct_for_tuple::drop_glue<'1, T, T>[TraitClause0]] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -534,8 +499,7 @@ pub fn h0(x: u64) -> u64
     storage_live(_2)
     _2 = copy x
     _0 = impl_ToU64_for_u64::to_u64(move _2)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(x)
     return
@@ -560,8 +524,7 @@ where
 
     storage_live(_0)
     drop[{built_in impl Destruct for T}::drop_glue<'2>] (*_1).x
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = ()
     storage_dead(_1)
     return
@@ -582,17 +545,13 @@ where
     _2 = move self.x
     _0 = TraitClause1::to_u64(move _2)
     ↳⚡ conditional_drop[{built_in impl Destruct for T}::drop_glue<'0>] _2
-        ↳⚡ storage_dead(self)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[impl_Destruct_for_Wrapper::drop_glue<'2, T>[TraitClause0]] self
-        ↳⚡ storage_dead(self)
-            unwind_terminate(in_cleanup)
-        storage_dead(self)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[impl_Destruct_for_Wrapper::drop_glue<'1, T>[TraitClause0]] self
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(self)
     return
 }
@@ -619,8 +578,7 @@ pub fn h1(x: Wrapper<u64>[{built_in impl Sized for u64}]) -> u64
     storage_live(_2)
     _2 = move x
     _0 = impl_ToU64_for_Wrapper::to_u64<u64>[{built_in impl Sized for u64}, impl_ToU64_for_u64](move _2)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(x)
     return
@@ -641,17 +599,13 @@ where
     _2 = move x
     _0 = impl_ToU64_for_Wrapper::to_u64<T>[TraitClause0, TraitClause1](move _2)
     ↳⚡ conditional_drop[impl_Destruct_for_Wrapper::drop_glue<'0, T>[TraitClause0]] _2
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[impl_Destruct_for_Wrapper::drop_glue<'2, T>[TraitClause0]] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[impl_Destruct_for_Wrapper::drop_glue<'1, T>[TraitClause0]] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -714,17 +668,13 @@ where
     _2 = move y
     _0 = TraitClause2::of_type<T2>[TraitClause1, TraitClause3, TraitClause0](move _2)
     ↳⚡ conditional_drop[{built_in impl Destruct for T2}::drop_glue<'0>] _2
-        ↳⚡ storage_dead(y)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[{built_in impl Destruct for T2}::drop_glue<'2>] y
-        ↳⚡ storage_dead(y)
-            unwind_terminate(in_cleanup)
-        storage_dead(y)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[{built_in impl Destruct for T2}::drop_glue<'1>] y
-    ↳⚡ storage_dead(y)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(y)
     return
 }
@@ -757,17 +707,13 @@ where
     _2 = move y
     _0 = TraitClause2::of_type[TraitClause0](move _2)
     ↳⚡ conditional_drop[{built_in impl Destruct for T2}::drop_glue<'0>] _2
-        ↳⚡ storage_dead(y)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[{built_in impl Destruct for T2}::drop_glue<'2>] y
-        ↳⚡ storage_dead(y)
-            unwind_terminate(in_cleanup)
-        storage_dead(y)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[{built_in impl Destruct for T2}::drop_glue<'1>] y
-    ↳⚡ storage_dead(y)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(y)
     return
 }
@@ -828,15 +774,9 @@ where
     _4 = move x_2
     x_3 = TraitClause1::to_u64(move _4)
     ↳⚡ conditional_drop[{built_in impl Destruct for T}::drop_glue<'4>] _4
-        ↳⚡ storage_dead(x_2)
-            storage_dead(self)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[{built_in impl Destruct for T}::drop_glue<'5>] x_2
-        ↳⚡ storage_dead(x_2)
-            storage_dead(self)
-            unwind_terminate(in_cleanup)
-        storage_dead(x_2)
-        storage_dead(self)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_4)
     fake_read(x_3)
@@ -853,11 +793,7 @@ where
         _8 = &y
         _0 = impl_TestTrait_for_TestType1::test<'9>(move _8)
         ↳⚡ conditional_drop[{built_in impl Destruct for T}::drop_glue<'5>] x_2
-            ↳⚡ storage_dead(x_2)
-                storage_dead(self)
-                unwind_terminate(in_cleanup)
-            storage_dead(x_2)
-            storage_dead(self)
+            ↳⚡ unwind_terminate(in_cleanup)
             unwind_continue
         storage_dead(_8)
     } else {
@@ -868,9 +804,7 @@ where
     storage_dead(y)
     storage_dead(x_3)
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'10>] x_2
-    ↳⚡ storage_dead(x_2)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x_2)
     storage_dead(self)
     return
@@ -910,8 +844,7 @@ where
     storage_live(_2)
     _2 = copy self._0
     _0 = TraitClause1::to_type(move _2)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(self)
     return
@@ -1028,8 +961,7 @@ where
     storage_live(_0)
     _0 = ()
     conditional_drop[{built_in impl Destruct for TraitClause1::W}::drop_glue<'0>] _1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     return
 }
@@ -1049,17 +981,13 @@ where
     _2 = move x
     _0 = TraitClause1::ImpliedClause3::to_u64(move _2)
     ↳⚡ conditional_drop[{built_in impl Destruct for TraitClause1::W}::drop_glue<'0>] _2
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[{built_in impl Destruct for TraitClause1::W}::drop_glue<'2>] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[{built_in impl Destruct for TraitClause1::W}::drop_glue<'1>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -1137,8 +1065,7 @@ where
     storage_live(_2)
     _2 = &(*x)
     _0 = TraitClause1::ImpliedClause1::get_name<'4>(move _2)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(x)
     return
@@ -1159,8 +1086,7 @@ where
     storage_live(_2)
     _2 = &(*x)
     _0 = TraitClause1::ImpliedClause1::get_w<'4>(move _2)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(x)
     return
@@ -1366,8 +1292,7 @@ where
     storage_live(_2)
     _2 = &(*x)
     _0 = TraitClause1::get_w<'4>(move _2)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(x)
     return
@@ -1540,8 +1465,7 @@ pub fn flabada<'a>(_x: &'a ()) -> Wrapper<(bool, &'a ())>[{built_in impl Sized f
 
     storage_live(_0)
     panic(todo_default_msg())
-    ↳⚡ storage_dead(_x)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: test_crate::{impl Fn<(&'a (),)> for for<'a> flabada<'a>}::call
@@ -1553,9 +1477,7 @@ pub extern "rust-call" fn {impl Fn<(&'a (),)> for for<'a> flabada<'a>}::call<'a,
 
     storage_live(_0)
     _0 = flabada<'20>(move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -1570,9 +1492,7 @@ pub extern "rust-call" fn call_mut<'a, '_1>(_1: &'_1 mut for<'a> flabada<'a>, _2
 
     storage_live(_0)
     _0 = flabada<'20>(move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -1587,9 +1507,7 @@ pub extern "rust-call" fn call_once<'a>(_1: for<'a> flabada<'a>, _2: (&'a (),)) 
 
     storage_live(_0)
     _0 = flabada<'18>(move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -1638,8 +1556,7 @@ where
     storage_live(_0)
     _0 = ()
     conditional_drop[{built_in impl Destruct for F}::drop_glue<'0>] _1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     return
 }

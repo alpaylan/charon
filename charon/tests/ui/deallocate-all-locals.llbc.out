@@ -120,11 +120,7 @@ fn sum(x: u32, y: u32) -> u32
     _6 = add_with_overflow<u32>[{built_in impl Sized for u32}, impl_Copy_for_u32](copy _4, copy _5)
     ↳⚡ undefined_behavior
     assert(move _6._1 == false) (overflow) else panic(panic_const_add_overflow())
-    ↳⚡ storage_dead(_8)
-        storage_dead(_6)
-        storage_dead(y)
-        storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     z = move _6._0
     storage_dead(_5)
     storage_dead(_4)
@@ -134,11 +130,7 @@ fn sum(x: u32, y: u32) -> u32
     _8 = add_with_overflow<u32>[{built_in impl Sized for u32}, impl_Copy_for_u32](copy _7, const 1u32)
     ↳⚡ undefined_behavior
     assert(move _8._1 == false) (overflow) else panic(panic_const_add_overflow())
-    ↳⚡ storage_dead(_8)
-        storage_dead(_6)
-        storage_dead(y)
-        storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = move _8._0
     storage_dead(_7)
     storage_dead(z)
@@ -177,10 +169,7 @@ unsafe fn drop_glue<'_0>(_1: &'_0 mut Guard)
     storage_live(_3)
     _2 = &mut (*_1)
     _3 = impl_Drop_for_Guard::drop<'6>(move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = ()
     storage_dead(_3)
     storage_dead(_2)
@@ -211,14 +200,11 @@ fn with_guard(x: u32) -> u32
     _3 = copy x
     _0 = sum(move _3, const 1u32)
     ↳⚡ conditional_drop[drop_glue<'0>] _g
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_3)
     conditional_drop[drop_glue<'1>] _g
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_g)
     storage_dead(x)
     return

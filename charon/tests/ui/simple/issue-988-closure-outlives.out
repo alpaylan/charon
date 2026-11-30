@@ -92,9 +92,7 @@ pub fn call_fn_shared<'_0>(a: &'_0 [u8], i: usize) -> u8
     _7 = copy i
     _6 = (move _7,)
     _0 = call<'21, '22, '32>(move _5, move _6)
-    ↳⚡ storage_dead(i)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_7)
     storage_dead(_6)
     storage_dead(_5)

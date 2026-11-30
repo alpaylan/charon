@@ -78,10 +78,7 @@ where
     storage_live(_4)
     _4 = &(*arg)
     _0 = TraitClause1::clone<'6>(move _4)
-    ↳⚡ storage_dead(_3)
-        storage_dead(arg)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(arg)
@@ -106,10 +103,7 @@ where
     storage_live(_3)
     _3 = concretize<&'_0 mut i32>(move _1)
     _0 = modify<'_0, '_1, T>[TraitClause0, TraitClause1](move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -197,9 +191,7 @@ where
     storage_live(_8)
     _8 = vtable_lookup<method_modify>(read _6.metadata)
     _0 = (read _8)<'27, '28>(move _6, move _7)
-    ↳⚡ storage_dead(arg)
-        storage_dead(_8)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_7)
     storage_dead(_6)
     storage_dead(_5)
@@ -236,11 +228,7 @@ fn main()
     _3 = &(*_4)
     _2 = &(*_3)
     _1 = modify_trait_object<'8, i32>[{built_in impl Sized for i32}, impl_Clone_for_i32](move _2)
-    ↳⚡ storage_dead(_4)
-        storage_dead(_7)
-        storage_dead(_6)
-        storage_dead(_5)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_3)
     storage_dead(_1)

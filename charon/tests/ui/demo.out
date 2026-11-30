@@ -121,10 +121,7 @@ pub fn use_mul2_add1(x: u32, y: u32) -> u32
     storage_live(_4)
     _4 = copy x
     _3 = mul2_add1(move _4)
-    ↳⚡ storage_dead(_6)
-        storage_dead(y)
-        storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_live(_5)
     _5 = copy y
@@ -243,10 +240,7 @@ where
         },
         CList::CNil => {
             panic(panic_default_msg())
-            ↳⚡ storage_dead(_11)
-                storage_dead(i)
-                storage_dead(l)
-                unwind_continue
+            ↳⚡ unwind_continue
         },
     }
     storage_live(x)
@@ -270,10 +264,7 @@ where
         _9 = move _11
         storage_dead(_10)
         _7 = list_nth<'12, T>[TraitClause0](move _8, move _9)
-        ↳⚡ storage_dead(_11)
-            storage_dead(i)
-            storage_dead(l)
-            unwind_continue
+        ↳⚡ unwind_continue
         _0 = &(*_7)
         storage_dead(_9)
         storage_dead(_8)
@@ -330,10 +321,7 @@ where
         },
         CList::CNil => {
             panic(panic_default_msg())
-            ↳⚡ storage_dead(_16)
-                storage_dead(i)
-                storage_dead(l)
-                unwind_continue
+            ↳⚡ unwind_continue
         },
     }
     storage_live(x)
@@ -364,10 +352,7 @@ where
         _14 = move _16
         storage_dead(_15)
         _12 = list_nth_mut<'17, T>[TraitClause0](move _13, move _14)
-        ↳⚡ storage_dead(_16)
-            storage_dead(i)
-            storage_dead(l)
-            unwind_continue
+        ↳⚡ unwind_continue
         _8 = &mut (*_12)
         storage_dead(_14)
         storage_dead(_13)
@@ -449,10 +434,7 @@ where
         }
     }
     panic(panic_default_msg())
-    ↳⚡ storage_dead(_7)
-        storage_dead(i)
-        storage_dead(l)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: test_crate::i32_id
@@ -486,10 +468,7 @@ pub fn i32_id(i: i32) -> i32
         _5 = move _7
         storage_dead(_6)
         _4 = i32_id(move _5)
-        ↳⚡ storage_dead(_8)
-            storage_dead(_7)
-            storage_dead(i)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_5)
         _8 = copy _4 panic.+ const 1i32
         _0 = move _8
@@ -534,8 +513,7 @@ where
             storage_live(_6)
             _6 = &two-phase-mut (*(*tl))
             _5 = list_tail<'12, T>[TraitClause0](move _6)
-            ↳⚡ storage_dead(l)
-                unwind_continue
+            ↳⚡ unwind_continue
             _3 = &mut (*_5)
             storage_dead(_6)
             storage_dead(_5)
@@ -605,8 +583,7 @@ where
     storage_live(_2)
     _2 = &two-phase-mut (*cnt)
     _0 = TraitClause1::incr<'4>(move _2)
-    ↳⚡ storage_dead(cnt)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(cnt)
     return

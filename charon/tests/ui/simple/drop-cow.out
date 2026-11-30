@@ -82,8 +82,7 @@ where
         },
         _ => {
             drop[TraitClause1::ImpliedClause4::drop_glue<'2>] ((*_1) as variant Cow::Owned)._0
-            ↳⚡ storage_dead(_1)
-                unwind_continue
+            ↳⚡ unwind_continue
         },
     }
     _0 = ()
@@ -105,8 +104,7 @@ where
     storage_live(_0)
     _0 = ()
     drop[impl_Destruct_for_Cow::drop_glue<'4, '5, B>[TraitClause0, TraitClause1, TraitClause2]] _1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     return
 }

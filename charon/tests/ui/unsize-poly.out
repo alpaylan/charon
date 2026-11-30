@@ -101,14 +101,11 @@ where
     _0 = unsize_cast<Box<U>[TraitClause1, {built_in impl Sized for Global}], TraitClause2>(move _2)
     conditional_drop[impl_Destruct_for_Box::drop_glue<'0, T, Global>[TraitClause0, {built_in impl Sized for Global}]] _2
     ↳⚡ conditional_drop[impl_Destruct_for_Box::drop_glue<'2, T, Global>[TraitClause0, {built_in impl Sized for Global}]] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[impl_Destruct_for_Box::drop_glue<'1, T, Global>[TraitClause0, {built_in impl Sized for Global}]] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -132,8 +129,7 @@ where
 
     storage_live(_0)
     drop[{built_in impl Destruct for P}::drop_glue<'2>] (*_1)._0
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = ()
     storage_dead(_1)
     return
@@ -167,14 +163,11 @@ where
     _0 = unsize_cast<Wrapper<Q>[TraitClause1], TraitClause2>(move _2)
     conditional_drop[impl_Destruct_for_Wrapper::drop_glue<'0, P>[TraitClause0]] _2
     ↳⚡ conditional_drop[impl_Destruct_for_Wrapper::drop_glue<'2, P>[TraitClause0]] x
-        ↳⚡ storage_dead(x)
-            unwind_terminate(in_cleanup)
-        storage_dead(x)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[impl_Destruct_for_Wrapper::drop_glue<'1, P>[TraitClause0]] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }

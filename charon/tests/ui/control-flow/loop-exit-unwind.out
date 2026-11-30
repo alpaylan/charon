@@ -55,10 +55,7 @@ unsafe fn drop_glue<'_0>(_1: &'_0 mut Guard)
     storage_live(_3)
     _2 = &mut (*_1)
     _3 = impl_Drop_for_Guard::drop<'6>(move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = ()
     storage_dead(_3)
     storage_dead(_2)
@@ -98,11 +95,7 @@ pub fn infinite_loop()
     loop {
         _2 = may_panic()
         ↳⚡ conditional_drop[drop_glue<'0>] _g
-            ↳⚡ storage_dead(_2)
-                storage_dead(_g)
-                unwind_terminate(in_cleanup)
-            storage_dead(_2)
-            storage_dead(_g)
+            ↳⚡ unwind_terminate(in_cleanup)
             unwind_continue
         continue 0
     }

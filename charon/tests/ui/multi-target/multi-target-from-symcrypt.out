@@ -522,9 +522,7 @@ fn impl_NttIntrinsicsInterface_for_NttIntrinsicsXmm::vec128_add(a: __m128i, b: _
     storage_live(_4)
     _4 = copy b
     _0 = _mm_add_epi16(move _3, move _4)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(b)
@@ -554,18 +552,14 @@ fn impl_NttIntrinsicsInterface_for_NttIntrinsicsXmm::vec128_store<'_0>(dst: &'_0
     ↳⚡ undefined_behavior
     storage_dead(_6)
     _4 = as_mut_ptr<'9, u16>[{built_in impl Sized for u16}](move _5)
-    ↳⚡ storage_dead(val)
-        storage_dead(dst)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     _3 = cast<*mut __m128i>(move _4)
     storage_dead(_4)
     storage_live(_7)
     _7 = copy val
     _0 = _mm_storeu_si128(move _3, move _7)
-    ↳⚡ storage_dead(val)
-        storage_dead(dst)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_7)
     storage_dead(_3)
     storage_dead(val)
@@ -593,14 +587,12 @@ fn impl_NttIntrinsicsInterface_for_NttIntrinsicsXmm::vec128_load<'_0>(src: &'_0 
     ↳⚡ undefined_behavior
     storage_dead(_5)
     _3 = as_ptr<'9, u16>[{built_in impl Sized for u16}](move _4)
-    ↳⚡ storage_dead(src)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     _2 = cast<*const __m128i>(move _3)
     storage_dead(_3)
     _0 = _mm_loadu_si128(move _2)
-    ↳⚡ storage_dead(src)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(src)
     return
@@ -636,9 +628,7 @@ fn impl_NttIntrinsicsInterface_for_NttIntrinsicsNeon::vec128_add(a: uint16x8_t, 
     storage_live(_4)
     _4 = copy b
     _0 = vaddq_u16(move _3, move _4)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(b)
@@ -666,16 +656,12 @@ fn impl_NttIntrinsicsInterface_for_NttIntrinsicsNeon::vec128_store<'_0>(dst: &'_
     ↳⚡ undefined_behavior
     storage_dead(_5)
     _3 = as_mut_ptr<'9, u16>[{built_in impl Sized for u16}](move _4)
-    ↳⚡ storage_dead(val)
-        storage_dead(dst)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_live(_6)
     _6 = copy val
     _0 = vst1q_u16(move _3, move _6)
-    ↳⚡ storage_dead(val)
-        storage_dead(dst)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     storage_dead(_3)
     storage_dead(val)
@@ -701,12 +687,10 @@ fn impl_NttIntrinsicsInterface_for_NttIntrinsicsNeon::vec128_load<'_0>(src: &'_0
     ↳⚡ undefined_behavior
     storage_dead(_4)
     _2 = as_ptr<'9, u16>[{built_in impl Sized for u16}](move _3)
-    ↳⚡ storage_dead(src)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     _0 = vld1q_u16(move _2)
-    ↳⚡ storage_dead(src)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(src)
     return
@@ -755,15 +739,7 @@ fn ntt_layer_generic<'_0, '_1>(a: &'_0 mut [u16; 8usize], b: &'_1 [u16; 8usize])
     storage_live(_4)
     _4 = Range { start: const 0usize, end: const 8usize }
     _3 = into_iter<Range<usize>[{built_in impl Sized for usize}]>[{built_in impl Sized for Range<usize>[{built_in impl Sized for usize}]}, impl_Iterator_for_Range<usize>[{built_in impl Sized for usize}, impl_Step_for_usize]](move _4)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_live(iter)
     iter = move _3
@@ -774,15 +750,7 @@ fn ntt_layer_generic<'_0, '_1>(a: &'_0 mut [u16; 8usize], b: &'_1 [u16; 8usize])
         _8 = &mut iter
         _7 = &two-phase-mut (*_8)
         _6 = next<'10, usize>[{built_in impl Sized for usize}, impl_Step_for_usize](move _7)
-        ↳⚡ storage_dead(b)
-            storage_dead(a)
-            storage_dead(_21)
-            storage_dead(_20)
-            storage_dead(_19)
-            storage_dead(_18)
-            storage_dead(_17)
-            storage_dead(_16)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_7)
         match _6 {
             Option::None => {
@@ -815,15 +783,7 @@ fn ntt_layer_generic<'_0, '_1>(a: &'_0 mut [u16; 8usize], b: &'_1 [u16; 8usize])
         ↳⚡ undefined_behavior
         _13 = copy (*_19)
         _10 = wrapping_add(move _11, move _13)
-        ↳⚡ storage_dead(b)
-            storage_dead(a)
-            storage_dead(_21)
-            storage_dead(_20)
-            storage_dead(_19)
-            storage_dead(_18)
-            storage_dead(_17)
-            storage_dead(_16)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_13)
         storage_dead(_11)
         storage_live(_15)
@@ -885,18 +845,14 @@ where
     storage_live(_4)
     _4 = &(*a)
     va = TraitClause1::vec128_load<'8>(move _4)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     fake_read(va)
     storage_live(vb)
     storage_live(_6)
     _6 = &(*b)
     vb = TraitClause1::vec128_load<'10>(move _6)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     fake_read(vb)
     storage_live(vr)
@@ -905,9 +861,7 @@ where
     storage_live(_9)
     _9 = copy vb
     vr = TraitClause1::vec128_add(move _8, move _9)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_9)
     storage_dead(_8)
     fake_read(vr)
@@ -917,9 +871,7 @@ where
     storage_live(_12)
     _12 = copy vr
     _10 = TraitClause1::vec128_store<'12>(move _11, move _12)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_12)
     storage_dead(_11)
     storage_dead(_10)
@@ -986,9 +938,7 @@ fn test_crate::poly_element_ntt_layer::x86_64-apple-darwin<'_0, '_1>(a: &'_0 mut
     storage_live(_0)
     storage_live(_3)
     _3 = cpu_features_present(read SYMCRYPT_CPU_FEATURE_SSE2)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     if move _3 {
     } else {
         storage_live(_7)
@@ -997,9 +947,7 @@ fn test_crate::poly_element_ntt_layer::x86_64-apple-darwin<'_0, '_1>(a: &'_0 mut
         storage_live(_9)
         _9 = &(*b)
         _7 = ntt_layer_generic<'22, '23>(move _8, move _9)
-        ↳⚡ storage_dead(b)
-            storage_dead(a)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_9)
         storage_dead(_8)
         storage_dead(_7)
@@ -1015,9 +963,7 @@ fn test_crate::poly_element_ntt_layer::x86_64-apple-darwin<'_0, '_1>(a: &'_0 mut
     storage_live(_6)
     _6 = &(*b)
     _4 = ntt_layer_vec128<'14, '15, NttIntrinsicsXmm>[{built_in impl Sized for NttIntrinsicsXmm}, impl_NttIntrinsicsInterface_for_NttIntrinsicsXmm](move _5, move _6)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     storage_dead(_5)
     storage_dead(_4)
@@ -1044,9 +990,7 @@ fn test_crate::poly_element_ntt_layer::aarch64-apple-darwin<'_0, '_1>(a: &'_0 mu
     storage_live(_0)
     storage_live(_3)
     _3 = cpu_features_present(read SYMCRYPT_CPU_FEATURE_NEON)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     if move _3 {
     } else {
         storage_live(_7)
@@ -1055,9 +999,7 @@ fn test_crate::poly_element_ntt_layer::aarch64-apple-darwin<'_0, '_1>(a: &'_0 mu
         storage_live(_9)
         _9 = &(*b)
         _7 = ntt_layer_generic<'22, '23>(move _8, move _9)
-        ↳⚡ storage_dead(b)
-            storage_dead(a)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_9)
         storage_dead(_8)
         storage_dead(_7)
@@ -1073,9 +1015,7 @@ fn test_crate::poly_element_ntt_layer::aarch64-apple-darwin<'_0, '_1>(a: &'_0 mu
     storage_live(_6)
     _6 = &(*b)
     _4 = ntt_layer_vec128<'14, '15, NttIntrinsicsNeon>[{built_in impl Sized for NttIntrinsicsNeon}, impl_NttIntrinsicsInterface_for_NttIntrinsicsNeon](move _5, move _6)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     storage_dead(_5)
     storage_dead(_4)

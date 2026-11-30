@@ -68,9 +68,7 @@ where
     storage_live(_0)
     _0 = ()
     conditional_drop[{built_in impl Destruct for F}::drop_glue<'2>] _f
-    ↳⚡ storage_dead(_f)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_f)
     storage_dead(self)
     return
@@ -100,9 +98,7 @@ where
     storage_live(_0)
     _0 = ()
     conditional_drop[{built_in impl Destruct for F}::drop_glue<'2>] _f
-    ↳⚡ storage_dead(_f)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_f)
     storage_dead(self)
     return

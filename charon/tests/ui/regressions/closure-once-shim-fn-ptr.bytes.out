@@ -30,10 +30,7 @@ extern "rust-call" fn {impl FnMut<()> for test_crate::AS_FN::{closure}}::call_mu
     storage_live(_3)
     _3 = &(*state)
     _0 = {impl Fn<()> for test_crate::AS_FN::{closure}}::call<'2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -52,10 +49,7 @@ extern "rust-call" fn {impl FnOnce<()> for test_crate::AS_FN::{closure}}::call_o
     storage_live(_3)
     _3 = &mut _1
     _0 = {impl FnMut<()> for test_crate::AS_FN::{closure}}::call_mut<'3>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -74,9 +68,7 @@ fn test_crate::AS_FN::{closure}::{as_fn}() -> u8
     args = ()
     state = test_crate::AS_FN::{closure} {  }
     _0 = {impl FnOnce<()> for test_crate::AS_FN::{closure}}::call_once(move state, move args)
-    ↳⚡ storage_dead(state)
-        storage_dead(args)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(state)
     storage_dead(args)
     return
@@ -126,10 +118,7 @@ extern "rust-call" fn {impl FnMut<()> for test_crate::mk_closure::{closure}}::ca
     storage_live(_3)
     _3 = &(*state)
     _0 = {impl Fn<()> for test_crate::mk_closure::{closure}}::call<'2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -148,10 +137,7 @@ extern "rust-call" fn {impl FnOnce<()> for test_crate::mk_closure::{closure}}::c
     storage_live(_3)
     _3 = &mut _1
     _0 = {impl FnMut<()> for test_crate::mk_closure::{closure}}::call_mut<'3>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -170,9 +156,7 @@ fn test_crate::mk_closure::{closure}::{as_fn}() -> u8
     args = ()
     state = test_crate::mk_closure::{closure} {  }
     _0 = {impl FnOnce<()> for test_crate::mk_closure::{closure}}::call_once(move state, move args)
-    ↳⚡ storage_dead(state)
-        storage_dead(args)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(state)
     storage_dead(args)
     return

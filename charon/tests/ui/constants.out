@@ -253,14 +253,11 @@ where
     _0 = Wrap { value: move _2 }
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'0>] _2
     ↳⚡ conditional_drop[{built_in impl Destruct for T}::drop_glue<'2>] value
-        ↳⚡ storage_dead(value)
-            unwind_terminate(in_cleanup)
-        storage_dead(value)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_2)
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'1>] value
-    ↳⚡ storage_dead(value)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(value)
     return
 }

@@ -104,8 +104,7 @@ where
     storage_live(_0)
     _0 = ()
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'0>] _1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     return
 }
@@ -127,8 +126,7 @@ fn pass_to_wrap<'_0>(p: &'_0 (dyn Trait + '_0))
     _3 = Wrap { _0: move _4 }
     storage_dead(_4)
     _2 = use_trait<Wrap<&'232 (dyn Trait + '227)>[{built_in impl Sized for &'232 (dyn Trait + '233)}]>[{built_in impl Sized for Wrap<&'232 (dyn Trait + '251)>[{built_in impl Sized for &'232 (dyn Trait + '257)}]}, impl_Trait_for_Wrap<&'232 (dyn Trait + '259)>[{built_in impl Sized for &'232 (dyn Trait + '265)}, impl_Deref_for_ref<'232, (dyn Trait + '267)>[{built_in impl MetaSized for (dyn Trait + '269)}], Trait<(dyn Trait + '272)>]](move _3)
-    ↳⚡ storage_dead(p)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     _0 = ()

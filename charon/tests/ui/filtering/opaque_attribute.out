@@ -78,8 +78,7 @@ where
             storage_live(_3)
             _3 = &(*x)
             _0 = TraitClause1::get_bool<'6>(move _3)
-            ↳⚡ storage_dead(self)
-                unwind_continue
+            ↳⚡ unwind_continue
             storage_dead(_3)
             storage_dead(x)
             storage_dead(self)

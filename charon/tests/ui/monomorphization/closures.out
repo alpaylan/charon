@@ -64,8 +64,7 @@ fn apply_to_zero::<test_crate::main::{closure}<'_>>(f: test_crate::main::{closur
     storage_live(_3)
     _3 = (const 0u8,)
     _0 = call<'7, '11>(move _2, move _3)
-    ↳⚡ storage_dead(f)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(f)
@@ -127,8 +126,7 @@ fn apply_to_zero_mut::<test_crate::main::{closure#1}<'_>>(f: test_crate::main::{
     storage_live(_3)
     _3 = (const 0u8,)
     _0 = call_mut<'7, '11>(move _2, move _3)
-    ↳⚡ storage_dead(f)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(f)
@@ -159,11 +157,7 @@ extern "rust-call" fn call_once(_1: test_crate::main::{closure#2}, tupled_args: 
     storage_live(_5)
     _5 = move _1._0
     _4 = drop::<Thing>(move _5)
-    ↳⚡ storage_dead(_7)
-        storage_dead(x)
-        storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     storage_live(_6)
@@ -192,8 +186,7 @@ fn apply_to_zero_once::<test_crate::main::{closure#2}>(f: test_crate::main::{clo
     storage_live(_3)
     _3 = (const 0u8,)
     _0 = call_once(move _2, move _3)
-    ↳⚡ storage_dead(f)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(f)

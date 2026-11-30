@@ -72,19 +72,9 @@ pub fn panic_fmt<'_0>(fmt: Arguments<'_0>) -> !
         _5 = &(*_6) with_metadata(read _6.metadata)
         storage_live(_7)
         _7 = caller<'23>()
-        ↳⚡ storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(pi)
-            storage_dead(_3)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
         pi = new<'26>(move _5, move _7, const true, const false)
-        ↳⚡ storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(pi)
-            storage_dead(_3)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_7)
         storage_dead(_5)
         storage_dead(_6)
@@ -93,12 +83,7 @@ pub fn panic_fmt<'_0>(fmt: Arguments<'_0>) -> !
         _9 = &pi
         _8 = &(*_9)
         _0 = panic_impl<'35, '36>(move _8)
-        ↳⚡ storage_dead(_9)
-            storage_dead(_8)
-            storage_dead(pi)
-            storage_dead(_3)
-            storage_dead(fmt)
-            unwind_continue
+        ↳⚡ unwind_continue
     }
     storage_live(_3)
     _3 = abort_immediate()

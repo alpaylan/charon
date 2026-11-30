@@ -50,9 +50,7 @@ fn {impl Tr for u8}::inherited::{vtable_method}::<u8><'_0>(_1: &'_0 (dyn Tr)) ->
     storage_live(_2)
     _2 = concretize<&'_0 u8>(move _1)
     _0 = inherited::<u8><'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -81,9 +79,7 @@ fn {impl Tr for u8}::overridden::{vtable_method}<'_0>(_1: &'_0 (dyn Tr)) -> u8
     storage_live(_2)
     _2 = concretize<&'_0 u8>(move _1)
     _0 = overridden<'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -155,19 +151,7 @@ fn main()
     _10 = move _11
     _2 = &(*_10)
     _1 = inherited::<u8><'19>(move _2)
-    ↳⚡ storage_dead(_10)
-        storage_dead(_9)
-        storage_dead(_8)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        storage_dead(_12)
-        storage_dead(_11)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(_12)
     storage_live(_16)
     storage_live(_17)
@@ -181,19 +165,7 @@ fn main()
     _9 = move _12
     _4 = &(*_9)
     _3 = overridden<'24>(move _4)
-    ↳⚡ storage_dead(_10)
-        storage_dead(_9)
-        storage_dead(_8)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(_17)
-        storage_dead(_16)
-        storage_dead(_15)
-        storage_dead(_14)
-        storage_dead(_13)
-        storage_dead(_12)
-        storage_dead(_11)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(_13)
     storage_live(_18)
     storage_live(_19)

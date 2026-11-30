@@ -396,8 +396,7 @@ where
     storage_dead(_12)
     storage_dead(_4)
     conditional_drop[{built_in impl Destruct for A}::drop_glue<'195>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -413,8 +412,7 @@ where
     storage_live(_0)
     _0 = move x
     conditional_drop[{built_in impl Destruct for T}::drop_glue<'0>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -430,9 +428,7 @@ where
 
     storage_live(_0)
     _0 = identity<T>[TraitClause0](move _2._0)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -462,8 +458,7 @@ where
     storage_live(_0)
     _0 = move x
     conditional_drop[{built_in impl core::marker::Destruct::<&_ mut _><'_0> for T0}::drop_glue<'0>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -479,8 +474,7 @@ where
     storage_live(_0)
     _0 = move x
     conditional_drop[{built_in impl core::marker::Destruct::<core::option::Option::<&_ mut _><_, _>[TraitClause0]><'_0>[TraitClause1] for T0}::drop_glue<'0>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -497,8 +491,7 @@ where
     storage_live(_0)
     _0 = move x
     conditional_drop[{built_in impl core::marker::Destruct::<core::option::Option::<core::option::Option::<&_ mut _><_, _>[TraitClause1]><_, _>[TraitClause0, TraitClause1]><'_0>[TraitClause1, TraitClause2] for T0}::drop_glue<'0>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -516,8 +509,7 @@ where
     storage_live(_0)
     _0 = move x
     conditional_drop[{built_in impl core::marker::Destruct::<IterMut<_, _>[TraitClause0]><'_0>[TraitClause1] for T0}::drop_glue<'0>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }
@@ -540,8 +532,7 @@ where
     storage_live(_4)
     _4 = &two-phase-mut (*x)
     _3 = test_crate::identity::<&_ mut _><'14, T>[{built_in impl core::marker::Sized::<&_ mut _><'14> for T}](move _4)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     _2 = &mut (*_3)
     storage_dead(_4)
     _0 = &mut (*_2)
@@ -604,25 +595,7 @@ where
         // let _ = Some(&mut 0u32).map(identity);
         // let _ = Some(&mut 0u32).map(mutable_identity);
         conditional_drop[{built_in impl Destruct for A}::drop_glue<'146>] x
-        ↳⚡ storage_dead(_19)
-            storage_dead(_18)
-            storage_dead(x)
-            storage_dead(_25)
-            storage_dead(_24)
-            storage_dead(_23)
-            storage_dead(_22)
-            storage_dead(_21)
-            storage_dead(_20)
-            unwind_terminate(in_cleanup)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(x)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_3)
     storage_dead(_2)
@@ -633,25 +606,7 @@ where
     _5 = &mut _6
     _4 = test_crate::identity::<&_ mut _><'155, u32>[{built_in impl core::marker::Sized::<&_ mut _><'155> for u32}](move _5)
     ↳⚡ conditional_drop[{built_in impl Destruct for A}::drop_glue<'146>] x
-        ↳⚡ storage_dead(_19)
-            storage_dead(_18)
-            storage_dead(x)
-            storage_dead(_25)
-            storage_dead(_24)
-            storage_dead(_23)
-            storage_dead(_22)
-            storage_dead(_21)
-            storage_dead(_20)
-            unwind_terminate(in_cleanup)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(x)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_5)
     storage_dead(_6)
@@ -666,25 +621,7 @@ where
     storage_dead(_9)
     _7 = test_crate::identity::<core::option::Option::<&_ mut _><_, _>[TraitClause1]><'222, u32>[{built_in impl core::marker::Sized::<core::option::Option::<&_ mut _><_, _>[TraitClause0]><'222>[{built_in impl core::marker::Sized::<&_ mut _><'222> for u32}] for u32}, {built_in impl core::marker::Sized::<&_ mut _><'222> for u32}](move _8)
     ↳⚡ conditional_drop[{built_in impl Destruct for A}::drop_glue<'146>] x
-        ↳⚡ storage_dead(_19)
-            storage_dead(_18)
-            storage_dead(x)
-            storage_dead(_25)
-            storage_dead(_24)
-            storage_dead(_23)
-            storage_dead(_22)
-            storage_dead(_21)
-            storage_dead(_20)
-            unwind_terminate(in_cleanup)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(x)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_8)
     storage_dead(_10)
@@ -700,25 +637,7 @@ where
     storage_dead(_13)
     _11 = test_crate::identity::<core::option::Option::<core::option::Option::<&_ mut _><_, _>[TraitClause1]><_, _>[TraitClause1, TraitClause2]><'589, A>[{built_in impl core::marker::Sized::<core::option::Option::<core::option::Option::<&_ mut _><_, _>[TraitClause1]><_, _>[TraitClause0, TraitClause1]><'589>[{built_in impl core::marker::Sized::<core::option::Option::<&_ mut _><_, _>[TraitClause0]><'589>[{built_in impl core::marker::Sized::<&_ mut _><'589> for A}] for A}, {built_in impl core::marker::Sized::<&_ mut _><'589> for A}] for A}, {built_in impl core::marker::Sized::<core::option::Option::<&_ mut _><_, _>[TraitClause0]><'589>[{built_in impl core::marker::Sized::<&_ mut _><'589> for A}] for A}, {built_in impl core::marker::Sized::<&_ mut _><'589> for A}](move _12)
     ↳⚡ conditional_drop[{built_in impl Destruct for A}::drop_glue<'146>] x
-        ↳⚡ storage_dead(_19)
-            storage_dead(_18)
-            storage_dead(x)
-            storage_dead(_25)
-            storage_dead(_24)
-            storage_dead(_23)
-            storage_dead(_22)
-            storage_dead(_21)
-            storage_dead(_20)
-            unwind_terminate(in_cleanup)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(x)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_live(_21)
     storage_live(_24)
@@ -737,40 +656,13 @@ where
     storage_dead(_17)
     _15 = map<&'1014 u32, &'1015 u32, identity<&'1016 u32>[{built_in impl Sized for &'1016 u32}]>[{built_in impl Sized for &'1014 u32}, {built_in impl Sized for &'1015 u32}, {built_in impl Sized for identity<&'1034 u32>[{built_in impl Sized for &'1034 u32}]}, {impl FnOnce<(T,)> for identity<T>[TraitClause0]}<&'1014 u32>[{built_in impl Sized for &'1014 u32}], {built_in impl Destruct for identity<&'1047 u32>[{built_in impl Sized for &'1047 u32}]}](move _16, const identity<&'1153 u32>[{built_in impl Sized for &'1153 u32}])
     ↳⚡ conditional_drop[{built_in impl Destruct for A}::drop_glue<'146>] x
-        ↳⚡ storage_dead(_19)
-            storage_dead(_18)
-            storage_dead(x)
-            storage_dead(_25)
-            storage_dead(_24)
-            storage_dead(_23)
-            storage_dead(_22)
-            storage_dead(_21)
-            storage_dead(_20)
-            unwind_terminate(in_cleanup)
-        storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(x)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_16)
     storage_dead(_15)
     _0 = ()
     conditional_drop[{built_in impl Destruct for A}::drop_glue<'1160>] x
-    ↳⚡ storage_dead(_19)
-        storage_dead(_18)
-        storage_dead(x)
-        storage_dead(_25)
-        storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_19)
     storage_dead(_18)
     storage_dead(x)
@@ -1040,8 +932,7 @@ where
     storage_live(_3)
     _3 = move x
     _2 = test_crate::identity::<IterMut<_, _>[TraitClause1]><'12, bool>[{built_in impl core::marker::Sized::<IterMut<_, _>[TraitClause0]><'12>[{built_in impl Sized for bool}] for bool}, {built_in impl Sized for bool}](move _3)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     _0 = ()

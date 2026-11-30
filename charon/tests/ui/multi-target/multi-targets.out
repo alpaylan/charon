@@ -45,8 +45,7 @@ pub fn test_crate::f3_different::i686-unknown-linux-gnu() -> u64
     storage_live(_2)
     storage_live(_1)
     _1 = f2_same()
-    ↳⚡ storage_dead(_2)
-        unwind_continue
+    ↳⚡ unwind_continue
     _2 = const 1u64 panic.+ copy _1
     _0 = move _2
     storage_dead(_1)
@@ -82,12 +81,10 @@ fn foo_same() -> u64
     storage_live(_3)
     storage_live(_1)
     _1 = f2_same()
-    ↳⚡ storage_dead(_3)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_live(_2)
     _2 = f3_different()
-    ↳⚡ storage_dead(_3)
-        unwind_continue
+    ↳⚡ unwind_continue
     _3 = copy _1 panic.+ copy _2
     _0 = move _3
     storage_dead(_2)

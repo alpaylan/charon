@@ -41,8 +41,7 @@ where
     storage_live(_0)
     _0 = ()
     conditional_drop[{built_in impl Destruct for M}::drop_glue<'0>] _msg
-    ↳⚡ storage_dead(_msg)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_msg)
     return
 }

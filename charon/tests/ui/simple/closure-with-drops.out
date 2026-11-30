@@ -53,8 +53,7 @@ where
 
     storage_live(_0)
     drop[TraitClause1::drop_glue<'2>] (*_1)._0
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = ()
     storage_dead(_1)
     return
@@ -74,8 +73,7 @@ where
     storage_live(_2)
     _2 = test_crate::foo::{closure} { _0: move x }
     drop[impl_Destruct_for_closure::drop_glue<'0, T>[TraitClause0, TraitClause1]] _2
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     _0 = ()
     storage_dead(x)
@@ -97,9 +95,7 @@ where
     storage_live(_3)
     _3 = move _1._0
     _0 = drop<T>[TraitClause0, TraitClause1, TraitClause1](move _3)
-    ↳⚡ storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(tupled_args)
     storage_dead(_1)

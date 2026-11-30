@@ -66,24 +66,10 @@ unsafe fn impl_Destruct_for_slice::drop_glue::<String><'_0>(_1: &'_0 mut [String
                         _4 = &raw mut (*_1)[copy _3]
                         _3 = move _3 wrap.+ const 1usize
                         drop[impl_Destruct_for_String::drop_glue<'3>] (*_4)
-                        ↳⚡ storage_dead(_7)
-                            storage_dead(_6)
-                            storage_dead(_5)
-                            storage_dead(_4)
-                            storage_dead(_3)
-                            storage_dead(_2)
-                            storage_dead(_1)
-                            unwind_terminate(in_cleanup)
+                        ↳⚡ unwind_terminate(in_cleanup)
                         continue 0
                     }
                 }
-                storage_dead(_7)
-                storage_dead(_6)
-                storage_dead(_5)
-                storage_dead(_4)
-                storage_dead(_3)
-                storage_dead(_2)
-                storage_dead(_1)
                 unwind_continue
             continue 0
         }
@@ -109,8 +95,7 @@ unsafe fn drop_glue::<[String]><'_0>(_1: &'_0 mut [String])
     storage_live(ret)
     ret = ()
     drop[impl_Destruct_for_slice::drop_glue::<String><'0>] (*_1)
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     return
 }
@@ -135,9 +120,7 @@ unsafe fn impl_Destruct_for_array::drop_glue::<String, 4usize><'_0>(_1: &'_0 mut
     storage_live(_2)
     _2 = unsize_cast<&'4 mut [String], 4usize>(move _1)
     _0 = drop_glue::<[String]><'8>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = ()
     storage_dead(_2)
     storage_dead(_1)
@@ -158,13 +141,10 @@ unsafe fn {impl Destruct for (String, String)}::drop_glue::<String, String><'_0>
     storage_live(_0)
     drop[impl_Destruct_for_String::drop_glue<'2>] (*_1)._0
     ↳⚡ drop[impl_Destruct_for_String::drop_glue<'4>] (*_1)._1
-        ↳⚡ storage_dead(_1)
-            unwind_terminate(in_cleanup)
-        storage_dead(_1)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     drop[impl_Destruct_for_String::drop_glue<'3>] (*_1)._1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = ()
     storage_dead(_1)
     return
@@ -179,8 +159,7 @@ fn drop_array(_1: [String; 4usize])
     storage_live(_0)
     _0 = ()
     drop[impl_Destruct_for_array::drop_glue::<String, 4usize><'0>] _1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     return
 }
@@ -194,8 +173,7 @@ fn drop_slice(_1: Box::<[String], Global>)
     storage_live(_0)
     _0 = ()
     drop[{impl Destruct for Box::<[String], Global>}::drop_glue::<[String], Global><'0>] _1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     return
 }
@@ -209,8 +187,7 @@ fn drop_tuple_string(_1: (String, String))
     storage_live(_0)
     _0 = ()
     drop[{impl Destruct for (String, String)}::drop_glue::<String, String><'0>] _1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     return
 }

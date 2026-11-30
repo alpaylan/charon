@@ -74,11 +74,7 @@ fn main()
     _2 = unsize_cast<&'10 (dyn Trait + '11), &impl_Trait_for_unit::{vtable}>(move _3)
     storage_dead(_3)
     _1 = use_debug<'15>(move _2)
-    ↳⚡ storage_dead(_5)
-        storage_dead(_8)
-        storage_dead(_7)
-        storage_dead(_6)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_4)
     storage_dead(_1)

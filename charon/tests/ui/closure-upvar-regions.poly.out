@@ -185,9 +185,7 @@ where
     storage_live(_5)
     _5 = ()
     _3 = {impl Fn<()> for test_crate::captured_closure::{closure}<'a, '_1, '_2>}::call<'32, '33, '34, '48>(move _4, move _5)
-    ↳⚡ storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3)
     storage_dead(_5)
     storage_dead(_4)
@@ -255,8 +253,7 @@ pub fn captured_generic_closure<'a>(x: &'a u8) -> test_crate::captured_generic_c
     storage_live(_3)
     _3 = copy x
     inner = generic_closure<&'39 u8>[{built_in impl Sized for &'39 u8}, impl_Copy_for_ref<'39, u8>](move _3)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     fake_read(inner)
     _0 = test_crate::captured_generic_closure::{closure} { _0: move inner }
@@ -286,9 +283,7 @@ where
     storage_live(_5)
     _5 = ()
     _3 = {impl Fn<()> for test_crate::generic_closure::{closure}<T>[TraitClause0, TraitClause1]}::call<'105, &'65 u8>[{built_in impl Sized for &'65 u8}, impl_Copy_for_ref<'65, u8>](move _4, move _5)
-    ↳⚡ storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3)
     storage_dead(_5)
     storage_dead(_4)
@@ -334,10 +329,7 @@ extern "rust-call" fn {impl Fn<(&'_0 u8,)> for test_crate::captured_fn_ptr::{clo
     storage_live(_6)
     _6 = &(*x)
     _4 = (move _5)<'7>(move _6)
-    ↳⚡ storage_dead(x)
-        storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_4)
     storage_dead(_6)
     storage_dead(_5)
@@ -386,10 +378,7 @@ where
     storage_live(_5)
     _5 = &(*x)
     _0 = (move _4)<'34>(move _5)
-    ↳⚡ storage_dead(x)
-        storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     storage_dead(x)
@@ -487,8 +476,7 @@ where
     storage_live(_3)
     _3 = &(*x)
     inner = generic_assoc_closure<'18, ()>[{built_in impl Sized for ()}, impl_WithItem_for_unit](move _3)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     fake_read(inner)
     _0 = test_crate::captured_assoc_closure::{closure} { _0: move inner }
@@ -519,9 +507,7 @@ where
     storage_live(_5)
     _5 = ()
     _3 = {impl Fn<()> for test_crate::generic_assoc_closure::{closure}<'a, '_1, '_2, T>[TraitClause0, TraitClause1]}::call<'31, '32, '33, '47, ()>[{built_in impl Sized for ()}, impl_WithItem_for_unit](move _4, move _5)
-    ↳⚡ storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     _0 = &(*_3)
     storage_dead(_5)
     storage_dead(_4)
@@ -611,8 +597,7 @@ where
     storage_live(_3)
     _3 = copy x
     inner = lifetime_assoc_closure<'a, T>[TraitClause0, TraitClause1](move _3)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     fake_read(inner)
     _0 = test_crate::captured_lifetime_assoc_closure::{closure} { _0: move inner }
@@ -645,9 +630,7 @@ where
     storage_live(_4)
     _4 = ()
     _0 = {impl Fn<()> for test_crate::lifetime_assoc_closure::{closure}<'a, '_1, '_2, T>[TraitClause0, TraitClause1]}::call<'42, '43, '44, '63, T>[TraitClause0, TraitClause1](move _3, move _4)
-    ↳⚡ storage_dead(tupled_args)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     storage_dead(tupled_args)

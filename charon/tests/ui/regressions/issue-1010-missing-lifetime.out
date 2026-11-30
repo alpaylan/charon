@@ -71,10 +71,7 @@ where
     storage_live(_3)
     _3 = &(*state)
     _0 = {impl Fn<(&'_0 u16,)> for test_crate::main::{closure#1}<'_0>}::call<'_0, '2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -93,10 +90,7 @@ extern "rust-call" fn {impl FnOnce<(&'_0 u16,)> for test_crate::main::{closure#1
     storage_live(_3)
     _3 = &mut _1
     _0 = {impl FnMut<(&'_0 u16,)> for test_crate::main::{closure#1}<'_0>}::call_mut<'_0, '18>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -117,10 +111,7 @@ fn {as_fn}<'_0>(arg1: &'_0 u16)
     args = (move arg1,)
     state = test_crate::main::{closure#1} {  }
     _0 = {impl FnOnce<(&'_0 u16,)> for test_crate::main::{closure#1}<'_0>}::call_once<'_0>(move state, move args)
-    ↳⚡ storage_dead(state)
-        storage_dead(args)
-        storage_dead(arg1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(state)
     storage_dead(args)
     storage_dead(arg1)

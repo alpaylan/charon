@@ -2,7 +2,7 @@
 //! no StorageLive and StorageDead instructions associated; this always includes the arguments
 //! and the return local, but also sometimes includes other locals. We make sure these additional
 //! locals get initialised at the start of the function if they're used anywhere.
-//! With `--deallocate-all-locals`, we also deallocate them before every function exit.
+//! With `--deallocate-all-locals`, we also deallocate them before every function return.
 use derive_generic_visitor::Visitor;
 
 use crate::ast::*;
@@ -108,16 +108,13 @@ impl Transform {
         });
         first_block.statements.splice(0..0, new_statements);
 
-        // Insert StorageDead instructions before every function exit.
+        // Insert StorageDead instructions before every function return. We don't add any on unwind
+        // paths: unwinding out of a function (or aborting) deallocates its locals anyway, and since
+        // nearly every call has an unwind path this would add #locals * #calls statements.
         if insert_missing_storage_deads {
             let locals_with_missing_storage_deads = storage_visitor.locals_missing_storage_deads();
             for block in &mut body.body {
-                if matches!(
-                    block.terminator.kind,
-                    TerminatorKind::UnwindTerminate(..)
-                        | TerminatorKind::Return
-                        | TerminatorKind::UnwindResume
-                ) {
+                if matches!(block.terminator.kind, TerminatorKind::Return) {
                     let span = block.terminator.span;
                     block
                         .statements
@@ -153,13 +150,9 @@ impl Transform {
 
         if insert_missing_storage_deads {
             let locals_with_missing_storage_deads = storage_visitor.locals_missing_storage_deads();
+            // Like above, only before returns.
             body.body.transform_sequences(|statements| {
-                if !matches!(
-                    &statements[0].kind,
-                    llbc_ast::StatementKind::UnwindTerminate(..)
-                        | llbc_ast::StatementKind::Return
-                        | llbc_ast::StatementKind::UnwindResume
-                ) {
+                if !matches!(&statements[0].kind, llbc_ast::StatementKind::Return) {
                     return Vec::new();
                 }
                 let span = statements[0].span;

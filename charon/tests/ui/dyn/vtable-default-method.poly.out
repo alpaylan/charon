@@ -46,9 +46,7 @@ where
     storage_live(_3)
     _3 = &(*self) with_metadata(read self.metadata)
     _2 = TraitClause0::base<'4>(move _3)
-    ↳⚡ storage_dead(_4)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     _4 = copy _2 panic.+ const 1i32
     _0 = move _4
@@ -70,9 +68,7 @@ where
     storage_live(_2)
     _2 = concretize<&'_0 Self>(move _1)
     _0 = test_crate::Trait::dflt<'_0, Self>[TraitClause0](move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -104,9 +100,7 @@ fn impl_Trait_for_Struct::base::{vtable_method}<'_0>(_1: &'_0 (dyn Trait)) -> i3
     storage_live(_2)
     _2 = concretize<&'_0 Struct>(move _1)
     _0 = base<'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -127,9 +121,7 @@ pub fn impl_Trait_for_Struct::dflt<'_0>(self: &'_0 Struct) -> i32
     storage_live(_3)
     _3 = &(*self)
     _2 = base<'4>(move _3)
-    ↳⚡ storage_dead(_4)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     _4 = copy _2 panic.+ const 1i32
     _0 = move _4
@@ -209,12 +201,7 @@ pub fn main()
     storage_live(_7)
     _7 = vtable_lookup<method_dflt>(read _5.metadata)
     _4 = (read _7)<'25>(move _5)
-    ↳⚡ storage_dead(_6)
-        storage_dead(_10)
-        storage_dead(_9)
-        storage_dead(_8)
-        storage_dead(_7)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ()

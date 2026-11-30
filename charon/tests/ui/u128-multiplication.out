@@ -39,14 +39,10 @@ where
     storage_live(_4)
     _4 = &(*source)
     _3 = TraitClause0::clone<'6>(move _4)
-    ↳⚡ storage_dead(source)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     drop[TraitClause1::drop_glue<'7>] (*self)
     ↳⚡ (*self) = move _3
-        storage_dead(source)
-        storage_dead(self)
         unwind_continue
     (*self) = move _3
     _0 = ()
@@ -85,14 +81,10 @@ where
     storage_live(_4)
     _4 = &(*source)
     _3 = impl_Clone_for_u128::clone<'6>(move _4)
-    ↳⚡ storage_dead(source)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     drop[TraitClause0::drop_glue<'7>] (*self)
     ↳⚡ (*self) = move _3
-        storage_dead(source)
-        storage_dead(self)
         unwind_continue
     (*self) = move _3
     _0 = ()
@@ -218,12 +210,7 @@ fn scalar_mul(low_high: [u128; 2usize], k: u128) -> [u128; 3usize]
     storage_dead(_8)
     storage_dead(_7)
     _5 = to_low_high(move _6)
-    ↳⚡ storage_dead(_21)
-        storage_dead(_19)
-        storage_dead(_10)
-        storage_dead(k)
-        storage_dead(low_high)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     storage_live(x)
     x = copy _5[const 0usize]
@@ -251,12 +238,7 @@ fn scalar_mul(low_high: [u128; 2usize], k: u128) -> [u128; 3usize]
     storage_dead(_20)
     storage_dead(_15)
     _13 = to_low_high(move _14)
-    ↳⚡ storage_dead(_21)
-        storage_dead(_19)
-        storage_dead(_10)
-        storage_dead(k)
-        storage_dead(low_high)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_14)
     storage_live(y)
     y = copy _13[const 0usize]
@@ -382,25 +364,13 @@ fn wide_mul_u128(a_1: u128, b_2: u128) -> (u128, u128)
     storage_live(_4)
     _4 = copy a_1
     a_3 = to_low_high(move _4)
-    ↳⚡ storage_dead(_42)
-        storage_dead(_37)
-        storage_dead(_35)
-        storage_dead(_25)
-        storage_dead(b_2)
-        storage_dead(a_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_live(b_5)
     storage_live(_6)
     _6 = copy b_2
     b_5 = to_low_high(move _6)
-    ↳⚡ storage_dead(_42)
-        storage_dead(_37)
-        storage_dead(_35)
-        storage_dead(_25)
-        storage_dead(b_2)
-        storage_dead(a_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     storage_live(low)
     storage_live(_8)
@@ -410,13 +380,7 @@ fn wide_mul_u128(a_1: u128, b_2: u128) -> (u128, u128)
     _10 = const 0usize
     _9 = copy b_5[copy _10]
     low = scalar_mul(move _8, move _9)
-    ↳⚡ storage_dead(_42)
-        storage_dead(_37)
-        storage_dead(_35)
-        storage_dead(_25)
-        storage_dead(b_2)
-        storage_dead(a_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_9)
     storage_dead(_8)
     storage_dead(_10)
@@ -428,13 +392,7 @@ fn wide_mul_u128(a_1: u128, b_2: u128) -> (u128, u128)
     _14 = const 1usize
     _13 = copy b_5[copy _14]
     high = scalar_mul(move _12, move _13)
-    ↳⚡ storage_dead(_42)
-        storage_dead(_37)
-        storage_dead(_35)
-        storage_dead(_25)
-        storage_dead(b_2)
-        storage_dead(a_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_13)
     storage_dead(_12)
     storage_dead(_14)
@@ -458,13 +416,7 @@ fn wide_mul_u128(a_1: u128, b_2: u128) -> (u128, u128)
     storage_dead(_23)
     storage_dead(_21)
     _19 = to_low_high(move _20)
-    ↳⚡ storage_dead(_42)
-        storage_dead(_37)
-        storage_dead(_35)
-        storage_dead(_25)
-        storage_dead(b_2)
-        storage_dead(a_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_20)
     storage_live(r1)
     r1 = copy _19[const 0usize]
@@ -495,13 +447,7 @@ fn wide_mul_u128(a_1: u128, b_2: u128) -> (u128, u128)
     storage_dead(_36)
     storage_dead(_30)
     _28 = to_low_high(move _29)
-    ↳⚡ storage_dead(_42)
-        storage_dead(_37)
-        storage_dead(_35)
-        storage_dead(_25)
-        storage_dead(b_2)
-        storage_dead(a_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_29)
     storage_live(r2)
     r2 = copy _28[const 0usize]
@@ -532,13 +478,7 @@ fn wide_mul_u128(a_1: u128, b_2: u128) -> (u128, u128)
     storage_dead(_46)
     storage_dead(_45)
     _43 = from_low_high(move _44)
-    ↳⚡ storage_dead(_42)
-        storage_dead(_37)
-        storage_dead(_35)
-        storage_dead(_25)
-        storage_dead(b_2)
-        storage_dead(a_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_44)
     storage_live(_47)
     storage_live(_48)
@@ -550,13 +490,7 @@ fn wide_mul_u128(a_1: u128, b_2: u128) -> (u128, u128)
     storage_dead(_50)
     storage_dead(_49)
     _47 = from_low_high(move _48)
-    ↳⚡ storage_dead(_42)
-        storage_dead(_37)
-        storage_dead(_35)
-        storage_dead(_25)
-        storage_dead(b_2)
-        storage_dead(a_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_48)
     _0 = (move _43, move _47)
     storage_dead(_47)
@@ -686,13 +620,7 @@ pub fn carrying_mul_add(self: u128, b: u128, c: u128, d: u128) -> (u128, u128)
     storage_live(_9)
     _9 = copy b
     _7 = wide_mul_u128(move _8, move _9)
-    ↳⚡ storage_dead(_25)
-        storage_dead(_17)
-        storage_dead(d)
-        storage_dead(c)
-        storage_dead(b)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_9)
     storage_dead(_8)
     storage_live(low_5)
@@ -706,13 +634,7 @@ pub fn carrying_mul_add(self: u128, b: u128, c: u128, d: u128) -> (u128, u128)
     storage_live(_14)
     _14 = copy c
     _12 = overflowing_add(move _13, move _14)
-    ↳⚡ storage_dead(_25)
-        storage_dead(_17)
-        storage_dead(d)
-        storage_dead(c)
-        storage_dead(b)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_14)
     storage_dead(_13)
     storage_live(low_10)
@@ -734,13 +656,7 @@ pub fn carrying_mul_add(self: u128, b: u128, c: u128, d: u128) -> (u128, u128)
     storage_live(_22)
     _22 = copy d
     _20 = overflowing_add(move _21, move _22)
-    ↳⚡ storage_dead(_25)
-        storage_dead(_17)
-        storage_dead(d)
-        storage_dead(c)
-        storage_dead(b)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_22)
     storage_dead(_21)
     storage_live(low_18)
@@ -795,9 +711,7 @@ pub fn mult_u128(a: u128, b: u128) -> u128
     storage_live(_5)
     _5 = copy b
     _3 = carrying_mul_add(move _4, move _5, const 0u128, const 0u128)
-    ↳⚡ storage_dead(b)
-        storage_dead(a)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = copy _3._0

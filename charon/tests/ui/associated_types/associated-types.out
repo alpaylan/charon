@@ -285,13 +285,11 @@ where
     storage_live(_4)
     _4 = copy x
     _3 = TraitClause1::use_item_provided<Clause2_Item>[TraitClause2](move _4)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     _2 = &_3
     storage_dead(_4)
     _0 = TraitClause2::ImpliedClause1::ImpliedClause1::clone<'33>(move _2)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_3)
     storage_dead(x)
@@ -332,8 +330,7 @@ where
     storage_live(_0)
     _0 = move x
     conditional_drop[{built_in impl Destruct for Clause2_Item}::drop_glue<'5>] x
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     return
 }

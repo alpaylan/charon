@@ -16,8 +16,7 @@ pub fn escape_default(c: u8) -> EscapeDefault
     storage_live(_2)
     _2 = copy c
     _0 = new(move _2)
-    ↳⚡ storage_dead(c)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(c)
     return

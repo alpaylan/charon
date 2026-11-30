@@ -59,8 +59,7 @@ where
     storage_live(_3)
     _3 = &(*self) with_metadata(read self.metadata)
     _2 = TraitClause0::consume<'4, ()>[{built_in impl Sized for ()}, impl_Takes_bool_for_unit](move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     _0 = ()
@@ -99,8 +98,7 @@ where
     storage_live(_3)
     _3 = &(*self)
     _2 = consume<'4, ()>[{built_in impl Sized for ()}, impl_Takes_bool_for_unit](move _3)
-    ↳⚡ storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     _0 = ()

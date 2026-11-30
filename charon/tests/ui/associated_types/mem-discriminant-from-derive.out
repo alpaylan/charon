@@ -139,9 +139,7 @@ pub fn impl_PartialEq_Enum_for_Enum::eq<'_0, '_1>(self: &'_0 Enum, other: &'_1 E
                     storage_live(_14)
                     _14 = &__arg1_0
                     _0 = impl_PartialEq_ref_for_ref::eq<'55, '56, '63, '64, u8, u8>[impl_PartialEq_u8_for_u8](move _13, move _14)
-                    ↳⚡ storage_dead(other)
-                        storage_dead(self)
-                        unwind_continue
+                    ↳⚡ unwind_continue
                     storage_dead(_14)
                     storage_dead(_13)
                     storage_dead(__arg1_0)

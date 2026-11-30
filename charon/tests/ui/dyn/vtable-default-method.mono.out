@@ -57,9 +57,7 @@ pub fn dflt::<Struct><'_0>(self: &'_0 Struct) -> i32
     storage_live(_3)
     _3 = &(*self)
     _2 = base<'6>(move _3)
-    ↳⚡ storage_dead(_4)
-        storage_dead(self)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     _4 = copy _2 panic.+ const 1i32
     _0 = move _4
@@ -79,9 +77,7 @@ fn test_crate::Trait::dflt::{vtable_method}::<Struct><'_0>(_1: &'_0 (dyn Trait))
     storage_live(_2)
     _2 = concretize<&'_0 Struct>(move _1)
     _0 = dflt::<Struct><'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -98,9 +94,7 @@ fn impl_Trait_for_Struct::base::{vtable_method}<'_0>(_1: &'_0 (dyn Trait)) -> i3
     storage_live(_2)
     _2 = concretize<&'_0 Struct>(move _1)
     _0 = base<'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -177,13 +171,7 @@ pub fn main()
     storage_live(_8)
     _8 = cast<fn(&'12 (dyn Trait + '13)) -> i32>(move _7)
     _4 = (read _8)(move _5)
-    ↳⚡ storage_dead(_6)
-        storage_dead(_11)
-        storage_dead(_10)
-        storage_dead(_9)
-        storage_dead(_8)
-        storage_dead(_7)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_dead(_4)
     _0 = ()

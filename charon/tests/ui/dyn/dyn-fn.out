@@ -113,9 +113,7 @@ fn takes_fn<'_0>(f: &'_0 (dyn for<'a> Fn<(&'a mut u32,), ImpliedClause1::Implied
     storage_live(_8)
     _8 = vtable_lookup<method_call>(read _4.metadata)
     _3 = (read _8)<'83>(move _4, move _5)
-    ↳⚡ storage_dead(f)
-        storage_dead(_8)
-        unwind_continue
+    ↳⚡ unwind_continue
     if move _3 {
     } else {
         storage_dead(_7)
@@ -184,10 +182,7 @@ where
     storage_live(_3)
     _3 = concretize<&'_1 {closure}>(move _1)
     _0 = call<'_0, '_1>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -227,10 +222,7 @@ extern "rust-call" fn call_mut<'_0, '_1>(state: &'_1 mut {closure}, args: (&'_0 
     storage_live(_3)
     _3 = &(*state)
     _0 = call<'_0, '2>(move _3, move args)
-    ↳⚡ storage_dead(_3)
-        storage_dead(args)
-        storage_dead(state)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(args)
     storage_dead(state)
@@ -249,10 +241,7 @@ extern "rust-call" fn call_once<'_0>(_1: {closure}, _2: (&'_0 mut u32,)) -> bool
     storage_live(_3)
     _3 = &mut _1
     _0 = call_mut<'_0, '15>(move _3, move _2)
-    ↳⚡ storage_dead(_3)
-        storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_dead(_1)
@@ -319,11 +308,7 @@ fn gives_fn()
     _1 = unsize_cast<&'22 (dyn for<'a> Fn<(&'a mut u32,), ImpliedClause1::ImpliedClause1::Output = bool> + '23), &impl_Fn_tuple_for_closure::{vtable}<'30>>(move _2)
     storage_dead(_2)
     _0 = takes_fn<'35>(move _1)
-    ↳⚡ storage_dead(_4)
-        storage_dead(_7)
-        storage_dead(_6)
-        storage_dead(_5)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     storage_dead(_3)
     storage_dead(_4)

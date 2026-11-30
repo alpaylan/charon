@@ -1221,13 +1221,7 @@ pub fn test_loops()
     storage_live(_0)
     storage_live(x_1)
     x_1 = test_loop1(const 2u32)
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     fake_read(x_1)
     storage_live(_2)
     storage_live(_3)
@@ -1236,24 +1230,12 @@ pub fn test_loops()
     storage_live(_19)
     _19 = &test_crate::test_loops::{promoted_const} with_metadata(const 24usize)
     assert(move _2 == true) else panic(panic(move _19))
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_3)
     storage_dead(_2)
     storage_live(x_4)
     x_4 = test_loop2(const 2u32)
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     fake_read(x_4)
     storage_live(_5)
     storage_live(_6)
@@ -1262,24 +1244,12 @@ pub fn test_loops()
     storage_live(_20)
     _20 = &test_crate::test_loops::{promoted_const#1} with_metadata(const 24usize)
     assert(move _5 == true) else panic(panic(move _20))
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     storage_dead(_5)
     storage_live(x_7)
     x_7 = test_loop3(const 2u32)
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     fake_read(x_7)
     storage_live(_8)
     storage_live(_9)
@@ -1288,24 +1258,12 @@ pub fn test_loops()
     storage_live(_21)
     _21 = &test_crate::test_loops::{promoted_const#2} with_metadata(const 24usize)
     assert(move _8 == true) else panic(panic(move _21))
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_9)
     storage_dead(_8)
     storage_live(x_10)
     x_10 = test_loop4(const 20u32)
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     fake_read(x_10)
     storage_live(_11)
     storage_live(_12)
@@ -1314,24 +1272,12 @@ pub fn test_loops()
     storage_live(_22)
     _22 = &test_crate::test_loops::{promoted_const#3} with_metadata(const 24usize)
     assert(move _11 == true) else panic(panic(move _22))
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_12)
     storage_dead(_11)
     storage_live(x_13)
     x_13 = test_loop5(const 2u32)
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     fake_read(x_13)
     storage_live(_14)
     storage_live(_15)
@@ -1340,24 +1286,12 @@ pub fn test_loops()
     storage_live(_23)
     _23 = &test_crate::test_loops::{promoted_const#4} with_metadata(const 24usize)
     assert(move _14 == true) else panic(panic(move _23))
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_15)
     storage_dead(_14)
     storage_live(x_16)
     x_16 = test_loop6(const 2u32)
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     fake_read(x_16)
     storage_live(_17)
     storage_live(_18)
@@ -1366,13 +1300,7 @@ pub fn test_loops()
     storage_live(_24)
     _24 = &test_crate::test_loops::{promoted_const#5} with_metadata(const 24usize)
     assert(move _17 == true) else panic(panic(move _24))
-    ↳⚡ storage_dead(_24)
-        storage_dead(_23)
-        storage_dead(_22)
-        storage_dead(_21)
-        storage_dead(_20)
-        storage_dead(_19)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_18)
     storage_dead(_17)
     _0 = ()
@@ -1431,11 +1359,7 @@ pub fn nested_loops_enum(step_out: usize, step_in: usize) -> usize
     storage_live(_5)
     _5 = Range { start: const 0i32, end: const 128i32 }
     _4 = into_iter<Range<i32>[{built_in impl Sized for i32}]>[{built_in impl Sized for Range<i32>[{built_in impl Sized for i32}]}, impl_Iterator_for_Range<i32>[{built_in impl Sized for i32}, impl_Step_for_i32]](move _5)
-    ↳⚡ storage_dead(_25)
-        storage_dead(_10)
-        storage_dead(step_in)
-        storage_dead(step_out)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_5)
     storage_live(iter_6)
     iter_6 = move _4
@@ -1446,11 +1370,7 @@ pub fn nested_loops_enum(step_out: usize, step_in: usize) -> usize
         _9 = &mut iter_6
         _8 = &two-phase-mut (*_9)
         _7 = next<'11, i32>[{built_in impl Sized for i32}, impl_Step_for_i32](move _8)
-        ↳⚡ storage_dead(_25)
-            storage_dead(_10)
-            storage_dead(step_in)
-            storage_dead(step_out)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_8)
         match _7 {
             Option::None => {
@@ -1476,11 +1396,7 @@ pub fn nested_loops_enum(step_out: usize, step_in: usize) -> usize
     _12 = Range { start: const 0usize, end: move _13 }
     storage_dead(_13)
     _11 = into_iter<Range<usize>[{built_in impl Sized for usize}]>[{built_in impl Sized for Range<usize>[{built_in impl Sized for usize}]}, impl_Iterator_for_Range<usize>[{built_in impl Sized for usize}, impl_Step_for_usize]](move _12)
-    ↳⚡ storage_dead(_25)
-        storage_dead(_10)
-        storage_dead(step_in)
-        storage_dead(step_out)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_12)
     storage_live(iter_14)
     iter_14 = move _11
@@ -1491,11 +1407,7 @@ pub fn nested_loops_enum(step_out: usize, step_in: usize) -> usize
         _17 = &mut iter_14
         _16 = &two-phase-mut (*_17)
         _15 = next<'15, usize>[{built_in impl Sized for usize}, impl_Step_for_usize](move _16)
-        ↳⚡ storage_dead(_25)
-            storage_dead(_10)
-            storage_dead(step_in)
-            storage_dead(step_out)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_16)
         match _15 {
             Option::None => {
@@ -1511,11 +1423,7 @@ pub fn nested_loops_enum(step_out: usize, step_in: usize) -> usize
         _19 = Range { start: const 0usize, end: move _20 }
         storage_dead(_20)
         _18 = into_iter<Range<usize>[{built_in impl Sized for usize}]>[{built_in impl Sized for Range<usize>[{built_in impl Sized for usize}]}, impl_Iterator_for_Range<usize>[{built_in impl Sized for usize}, impl_Step_for_usize]](move _19)
-        ↳⚡ storage_dead(_25)
-            storage_dead(_10)
-            storage_dead(step_in)
-            storage_dead(step_out)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_19)
         storage_live(iter_21)
         iter_21 = move _18
@@ -1526,11 +1434,7 @@ pub fn nested_loops_enum(step_out: usize, step_in: usize) -> usize
             _24 = &mut iter_21
             _23 = &two-phase-mut (*_24)
             _22 = next<'18, usize>[{built_in impl Sized for usize}, impl_Step_for_usize](move _23)
-            ↳⚡ storage_dead(_25)
-                storage_dead(_10)
-                storage_dead(step_in)
-                storage_dead(step_out)
-                unwind_continue
+            ↳⚡ unwind_continue
             storage_dead(_23)
             match _22 {
                 Option::None => {
@@ -1608,10 +1512,7 @@ pub fn loop_inside_if(b: bool, n: u32) -> u32
     _6 = Range { start: const 0u32, end: move _7 }
     storage_dead(_7)
     _5 = into_iter<Range<u32>[{built_in impl Sized for u32}]>[{built_in impl Sized for Range<u32>[{built_in impl Sized for u32}]}, impl_Iterator_for_Range<u32>[{built_in impl Sized for u32}, impl_Step_for_u32]](move _6)
-    ↳⚡ storage_dead(_14)
-        storage_dead(n)
-        storage_dead(b)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_6)
     storage_live(iter)
     iter = move _5
@@ -1622,10 +1523,7 @@ pub fn loop_inside_if(b: bool, n: u32) -> u32
         _11 = &mut iter
         _10 = &two-phase-mut (*_11)
         _9 = next<'6, u32>[{built_in impl Sized for u32}, impl_Step_for_u32](move _10)
-        ↳⚡ storage_dead(_14)
-            storage_dead(n)
-            storage_dead(b)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_10)
         match _9 {
             Option::None => {
@@ -1816,9 +1714,7 @@ pub fn clear<'_0>(v: &'_0 mut Vec<u32>[{built_in impl Sized for u32}, {built_in 
         storage_live(_6)
         _6 = &(*v)
         _5 = alloc::vec::{Vec<T>[TraitClause0, TraitClause1]}::len<'10, u32, Global>[{built_in impl Sized for u32}, {built_in impl Sized for Global}](move _6)
-        ↳⚡ storage_dead(_10)
-            storage_dead(v)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_6)
         _3 = move _4 < move _5
         if move _3 {
@@ -1833,9 +1729,7 @@ pub fn clear<'_0>(v: &'_0 mut Vec<u32>[{built_in impl Sized for u32}, {built_in 
         storage_live(_9)
         _9 = copy i
         _7 = impl_IndexMut_for_Vec::index_mut<'14, u32, usize, Global>[{built_in impl Sized for u32}, {built_in impl Sized for usize}, {built_in impl Sized for Global}, impl_SliceIndex_slice_for_usize<u32>[{built_in impl Sized for u32}]](move _8, move _9)
-        ↳⚡ storage_dead(_10)
-            storage_dead(v)
-            unwind_continue
+        ↳⚡ unwind_continue
         storage_dead(_9)
         storage_dead(_8)
         (*_7) = const 0u32
@@ -1920,9 +1814,7 @@ pub fn get_elem_mut<'_0>(ls: &'_0 mut List<usize>[{built_in impl Sized for usize
         }
     }
     panic(panic_default_msg())
-    ↳⚡ storage_dead(x)
-        storage_dead(ls)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: test_crate::list_nth_mut_loop_with_id
@@ -1984,10 +1876,7 @@ where
         }
     }
     panic(panic_default_msg())
-    ↳⚡ storage_dead(_8)
-        storage_dead(i)
-        storage_dead(ls)
-        unwind_continue
+    ↳⚡ unwind_continue
 }
 
 // Full name: test_crate::loop_break_1

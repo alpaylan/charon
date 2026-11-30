@@ -99,9 +99,7 @@ fn impl_Consume_for_S::read::{vtable_method}<'_0>(_1: &'_0 (dyn Consume)) -> u32
     storage_live(_2)
     _2 = concretize<&'_0 S>(move _1)
     _0 = impl_Consume_for_S::read<'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -130,9 +128,7 @@ fn impl_Consume_for_S::consume::{vtable_method}(_1: *mut (dyn Consume)) -> u32
     storage_live(_2)
     _2 = concretize<*mut S>(move _1)
     _0 = impl_Consume_for_S::consume(move (*_2))
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -186,9 +182,7 @@ fn {impl Consume for *mut u32}::read::{vtable_method}<'_0>(_1: &'_0 (dyn Consume
     storage_live(_2)
     _2 = concretize<&'_0 *mut u32>(move _1)
     _0 = {impl Consume for *mut u32}::read<'_0>(move _2)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -217,9 +211,7 @@ fn {impl Consume for *mut u32}::consume::{vtable_method}(_1: *mut (dyn Consume))
     storage_live(_2)
     _2 = concretize<*mut *mut u32>(move _1)
     _0 = {impl Consume for *mut u32}::consume(move (*_2))
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -292,18 +284,15 @@ fn mk_ptr(x: *mut u32) -> Box::<(dyn Consume), Global>
     storage_live(_4)
     _4 = copy x
     _3 = alloc::boxed::{Box::<*mut u32, Global>}::new::<*mut u32>(move _4)
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     _2 = unsize_cast<Box::<(dyn Consume), Global>, &{impl Consume for *mut u32}::{vtable}>(move _3)
     conditional_drop[{impl Destruct for Box::<*mut u32, Global>}::drop_glue::<*mut u32, Global><'0>] _3
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_4)
     storage_dead(_3)
     _0 = unsize_cast<Box::<(dyn Consume), Global>,  at []>(move _2)
     conditional_drop[{impl Destruct for Box::<(dyn Consume), Global>}::drop_glue::<(dyn Consume), Global><'1>] _2
-    ↳⚡ storage_dead(x)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(x)
     return
@@ -330,11 +319,7 @@ fn main()
     storage_live(_0)
     storage_live(x)
     x = mk()
-    ↳⚡ storage_dead(_13)
-        storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_10)
-        unwind_continue
+    ↳⚡ unwind_continue
     fake_read(x)
     storage_live(_v_2)
     storage_live(_3)
@@ -345,15 +330,7 @@ fn main()
     _11 = cast<fn(&'3 (dyn Consume + '4)) -> u32>(move _10)
     _v_2 = (read _11)(move _3)
     ↳⚡ conditional_drop[{impl Destruct for Box::<(dyn Consume), Global>}::drop_glue::<(dyn Consume), Global><'17>] x
-        ↳⚡ storage_dead(_13)
-            storage_dead(_12)
-            storage_dead(_11)
-            storage_dead(_10)
-            unwind_terminate(in_cleanup)
-        storage_dead(_13)
-        storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_10)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_3)
     fake_read(_v_2)
@@ -367,15 +344,7 @@ fn main()
     _6 = &raw mut (*_7)
     p = mk_ptr(move _6)
     ↳⚡ conditional_drop[{impl Destruct for Box::<(dyn Consume), Global>}::drop_glue::<(dyn Consume), Global><'17>] x
-        ↳⚡ storage_dead(_13)
-            storage_dead(_12)
-            storage_dead(_11)
-            storage_dead(_10)
-            unwind_terminate(in_cleanup)
-        storage_dead(_13)
-        storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_10)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_6)
     fake_read(p)
@@ -389,21 +358,9 @@ fn main()
     _13 = cast<fn(&'7 (dyn Consume + '8)) -> u32>(move _12)
     _v_8 = (read _13)(move _9)
     ↳⚡ conditional_drop[{impl Destruct for Box::<(dyn Consume), Global>}::drop_glue::<(dyn Consume), Global><'24>] p
-        ↳⚡ storage_dead(_13)
-            storage_dead(_12)
-            storage_dead(_11)
-            storage_dead(_10)
-            unwind_terminate(in_cleanup)
+        ↳⚡ unwind_terminate(in_cleanup)
         conditional_drop[{impl Destruct for Box::<(dyn Consume), Global>}::drop_glue::<(dyn Consume), Global><'17>] x
-        ↳⚡ storage_dead(_13)
-            storage_dead(_12)
-            storage_dead(_11)
-            storage_dead(_10)
-            unwind_terminate(in_cleanup)
-        storage_dead(_13)
-        storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_10)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(_9)
     fake_read(_v_8)
@@ -411,25 +368,13 @@ fn main()
     storage_dead(_v_8)
     conditional_drop[{impl Destruct for Box::<(dyn Consume), Global>}::drop_glue::<(dyn Consume), Global><'25>] p
     ↳⚡ conditional_drop[{impl Destruct for Box::<(dyn Consume), Global>}::drop_glue::<(dyn Consume), Global><'17>] x
-        ↳⚡ storage_dead(_13)
-            storage_dead(_12)
-            storage_dead(_11)
-            storage_dead(_10)
-            unwind_terminate(in_cleanup)
-        storage_dead(_13)
-        storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_10)
+        ↳⚡ unwind_terminate(in_cleanup)
         unwind_continue
     storage_dead(p)
     storage_dead(n)
     storage_dead(_v_2)
     conditional_drop[{impl Destruct for Box::<(dyn Consume), Global>}::drop_glue::<(dyn Consume), Global><'26>] x
-    ↳⚡ storage_dead(_13)
-        storage_dead(_12)
-        storage_dead(_11)
-        storage_dead(_10)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(x)
     storage_dead(_13)
     storage_dead(_12)

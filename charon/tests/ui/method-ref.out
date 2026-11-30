@@ -84,9 +84,7 @@ where
 
     storage_live(_0)
     _0 = TraitClause0::cmp<'14, '15>(move _2._0, move _2._1)
-    ↳⚡ storage_dead(_2)
-        storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_2)
     storage_dead(_1)
     return
@@ -122,8 +120,7 @@ where
     storage_live(_0)
     _0 = ()
     conditional_drop[{built_in impl Destruct for F}::drop_glue<'0>] _1
-    ↳⚡ storage_dead(_1)
-        unwind_continue
+    ↳⚡ unwind_continue
     storage_dead(_1)
     return
 }

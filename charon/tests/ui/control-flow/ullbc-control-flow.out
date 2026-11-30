@@ -464,11 +464,6 @@ pub fn nested_loops_enum(step_out: usize, step_in: usize) -> usize
     }
 
     bb16 (cleanup): {
-        storage_dead(_25);
-        storage_dead(_10);
-        storage_dead(step_in);
-        storage_dead(step_out);
-        storage_dead(_28);
         unwind_continue;
     }
 }
