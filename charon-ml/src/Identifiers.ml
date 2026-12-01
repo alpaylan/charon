@@ -212,7 +212,7 @@ module IdImpl () = struct
   module Ord = struct
     type t = id
 
-    let compare = compare
+    let compare = Int.compare
     let equal = Int.equal
     let hash = hash_id
     let to_string = to_string
@@ -296,8 +296,8 @@ module IdImpl () = struct
   let of_int x = x
   let id_of_json = OfJsonBasic.int_of_json
   let id_of_postcard = OfPostcardBasic.int_of_postcard
-  let compare_id = compare
-  let equal_id = ( = )
+  let compare_id = Int.compare
+  let equal_id = Int.equal
   let max id0 id1 = if id0 > id1 then id0 else id1
   let min id0 id1 = if id0 < id1 then id0 else id1
   let nth v id = List.nth v id
