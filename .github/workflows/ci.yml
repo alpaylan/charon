@@ -18,6 +18,13 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
+# FORK ONLY (alpaylan/charon): the fork's default workflow token is read-only
+# (`actions: none`), and `select-runner.yml` asks for `actions: read`, which
+# makes the whole workflow fail at startup. Grant it explicitly.
+permissions:
+  actions: read
+  contents: read
+
 env:
   HAS_CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN != '' }}
 
